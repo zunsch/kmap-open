@@ -1,0 +1,143 @@
+[
+ {
+  "id": "c0bbe6ed-8614-f504-e8ee-65a123a9a9da",
+  "conversation_id": "c0bbe6ed-8614-f504-e8ee-65a123a9a9da",
+  "title": "阴影里的颜色",
+  "create_time": 1770908400.0,
+  "update_time": 1770909000.0,
+  "mapping": {
+   "d01a914c-d5be-785a-9187-df42811e7616": {
+    "id": "d01a914c-d5be-785a-9187-df42811e7616",
+    "parent": null,
+    "children": [
+     "afbc9ca9-d38f-8c45-041d-cd94cdff5a1c"
+    ],
+    "message": {
+     "id": "d01a914c-d5be-785a-9187-df42811e7616",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1770908400.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "我在画静物，想问一下：阴影里面到底要不要加一点互补色？比如红色的布，它的阴影是用暗红加黑，还是加一点绿色更好？我看很多人说不要用纯黑压暗，可是我不太懂为什么。"
+      ]
+     }
+    }
+   },
+   "afbc9ca9-d38f-8c45-041d-cd94cdff5a1c": {
+    "id": "afbc9ca9-d38f-8c45-041d-cd94cdff5a1c",
+    "parent": "d01a914c-d5be-785a-9187-df42811e7616",
+    "children": [],
+    "message": {
+     "id": "afbc9ca9-d38f-8c45-041d-cd94cdff5a1c",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1770908460.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "通常不建议用黑色直接压暗，因为会让颜色变脏。可以在暗部加入一点互补色或者偏冷的颜色来降低纯度……"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "b6104b84-e490-7d49-cc47-93d795850e21",
+  "conversation_id": "b6104b84-e490-7d49-cc47-93d795850e21",
+  "title": "烦",
+  "create_time": 1776697200.0,
+  "update_time": 1776697800.0,
+  "mapping": {
+   "a4946d15-b17d-d255-f4c1-8226aed23b0f": {
+    "id": "a4946d15-b17d-d255-f4c1-8226aed23b0f",
+    "parent": null,
+    "children": [
+     "0ab77988-07fa-22f7-15c8-91ff3add6527"
+    ],
+    "message": {
+     "id": "a4946d15-b17d-d255-f4c1-8226aed23b0f",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1776697200.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "今天又画坏了，整张都是脏的，我真的觉得自己画得好烂好烂，根本不该学画画，看别人的东西就想把自己的全撕了。烦死了，什么都不想做，就想睡觉。"
+      ]
+     }
+    }
+   },
+   "0ab77988-07fa-22f7-15c8-91ff3add6527": {
+    "id": "0ab77988-07fa-22f7-15c8-91ff3add6527",
+    "parent": "a4946d15-b17d-d255-f4c1-8226aed23b0f",
+    "children": [],
+    "message": {
+     "id": "0ab77988-07fa-22f7-15c8-91ff3add6527",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1776697260.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "听起来今天真的很挫败。画坏一张并不代表你不适合画画……"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "f5a2d879-5c57-532b-a31a-49dd22126540",
+  "conversation_id": "f5a2d879-5c57-532b-a31a-49dd22126540",
+  "title": "不想去了",
+  "create_time": 1779289200.0,
+  "update_time": 1779289800.0,
+  "mapping": {
+   "738e0b77-d5f8-60c3-606a-0deb1adbce5d": {
+    "id": "738e0b77-d5f8-60c3-606a-0deb1adbce5d",
+    "parent": null,
+    "children": [
+     "04d2be09-a0b5-5864-0cff-f0548efba442"
+    ],
+    "message": {
+     "id": "738e0b77-d5f8-60c3-606a-0deb1adbce5d",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1779289200.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "我真的讨厌游泳，水好冷，每次一想到要去泳池就烦，换衣服也烦，头发湿着也烦。我是不是什么事情都坚持不下来啊，好烦好烦好烦，真的不想再想这件事了。"
+      ]
+     }
+    }
+   },
+   "04d2be09-a0b5-5864-0cff-f0548efba442": {
+    "id": "04d2be09-a0b5-5864-0cff-f0548efba442",
+    "parent": "738e0b77-d5f8-60c3-606a-0deb1adbce5d",
+    "children": [],
+    "message": {
+     "id": "04d2be09-a0b5-5864-0cff-f0548efba442",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1779289260.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "这种烦躁感很常见，尤其是在一项新运动的早期……"
+      ]
+     }
+    }
+   }
+  }
+ }
+]

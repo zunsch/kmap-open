@@ -1,0 +1,145 @@
+{
+ "current": "talk",
+ "goals": [
+  {
+   "id": "talk",
+   "name": {
+    "en": "Give a clear ten-minute talk",
+    "zh": "讲清楚一个十分钟的演讲"
+   },
+   "why": {
+    "en": "People follow my examples but miss the point.",
+    "zh": "别人听懂了例子，却没听懂结论。"
+   },
+   "done_when": {
+    "en": "two listeners can repeat the main claim without help",
+    "zh": "两位听众不用提示就能说出主要观点"
+   },
+   "needs": [
+    {
+     "skill": "Oral communication",
+     "level": "B",
+     "cause": "skill",
+     "cause_why": {
+      "en": "Both rehearsals ran over time at the same slide.",
+      "zh": "两次排练都在同一页超时。"
+     }
+    },
+    {
+     "skill": "Written communication",
+     "level": "C"
+    },
+    {
+     "skill": "Critical thinking",
+     "level": "C"
+    }
+   ],
+   "tried": [
+    {
+     "date": "2026-06-12",
+     "result": "split",
+     "note": {
+      "en": "One listener got it, one did not.",
+      "zh": "一个人听懂了，一个人没有。"
+     },
+     "done": "yes",
+     "changed": {
+      "en": "Listeners asked fewer questions about the example.",
+      "zh": "听众对例子的疑问变少了。"
+     },
+     "worked": "unsure"
+    }
+   ],
+   "cost": {
+    "en": "Three evenings a week for a month.",
+    "zh": "一个月，每周三个晚上。"
+   },
+   "relates": [
+    {
+     "id": "pots",
+     "how": {
+      "en": "Both need the same evenings.",
+      "zh": "两个都要占用同样的晚上。"
+     }
+    }
+   ],
+   "options": [
+    {
+     "id": "cut",
+     "do": {
+      "en": "Cut the talk to one claim and one example.",
+      "zh": "只留一个观点和一个例子。"
+     },
+     "good": {
+      "en": "fastest to test",
+      "zh": "最快能试出来"
+     },
+     "bad": {
+      "en": "loses the wider picture",
+      "zh": "会丢掉背景"
+     }
+    },
+    {
+     "id": "club",
+     "do": {
+      "en": "Join a speaking club.",
+      "zh": "参加演讲社。"
+     },
+     "good": {
+      "en": "regular feedback from strangers",
+      "zh": "定期有陌生人反馈"
+     },
+     "bad": {
+      "en": "one evening a week for good",
+      "zh": "每周固定占一个晚上"
+     }
+    }
+   ],
+   "chosen": "cut",
+   "chosen_why": {
+    "en": "It can be tried this week.",
+    "zh": "这周就能试。"
+   }
+  },
+  {
+   "id": "pots",
+   "name": {
+    "en": "Make a set of mugs that match",
+    "zh": "做一套尺寸一致的杯子"
+   },
+   "needs": [
+    {
+     "skill": "Handicrafts",
+     "level": "B"
+    },
+    {
+     "skill": "Quantitative literacy",
+     "level": "C"
+    }
+   ],
+   "step": {
+    "date": "2026-06-01",
+    "do": {
+     "en": "Throw three mugs from the same weight of clay and measure the rims.",
+     "zh": "用同样重的泥拉三个杯子，量口径。"
+    },
+    "why": {
+     "en": "The last set differed by 6 mm; weight is the easiest cause to rule out.",
+     "zh": "上一套差 6 毫米，先排除最容易查的原因：泥的重量。"
+    },
+    "if_yes": {
+     "en": "the rims are within 2 mm: weight was the cause, keep weighing.",
+     "zh": "口径差在 2 毫米内，原因就是重量，以后都称。"
+    },
+    "if_no": {
+     "en": "look at how far each wall was pulled.",
+     "zh": "去看每个杯壁拉了多高。"
+    },
+    "stop": {
+     "en": "after three mugs.",
+     "zh": "做完三个就停。"
+    }
+   }
+  }
+ ]
+}

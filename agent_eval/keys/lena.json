@@ -1,0 +1,99 @@
+{
+ "tnow": "2026-12-01",
+ "skills": [
+  {
+   "id": "ceramics",
+   "keywords": [
+    "ceramic",
+    "wheel",
+    "glaze",
+    "bowl",
+    "mug",
+    "handicraft",
+    "pottery"
+   ],
+   "expect_g": "C",
+   "expect_tl": {
+    "2025-02": "D",
+    "2025-03": "C",
+    "2025-05": "C"
+   },
+   "why": "done 2025-02-03 and 2025-03-20 (45 days: C); one passed college course (A-, 2025-05-20) shows C, not B"
+  },
+  {
+   "id": "spanish",
+   "keywords": [
+    "spanish",
+    "language acquisition"
+   ],
+   "expect_g": "E",
+   "why": "only asked, 2025-01 and 2025-08"
+  },
+  {
+   "id": "programming",
+   "keywords": [
+    "python",
+    "software"
+   ],
+   "expect_g": "D",
+   "why": "one script, 2025-04-05"
+  },
+  {
+   "id": "bread",
+   "keywords": [
+    "sourdough",
+    "bread",
+    "loaf",
+    "food processing"
+   ],
+   "expect_g": "C",
+   "expect_tl": {
+    "2025-05": "D",
+    "2025-07": "C"
+   },
+   "why": "2025-05-11, 2025-07-19 (69 days), 2025-09-07"
+  },
+  {
+   "id": "climbing",
+   "keywords": [
+    "boulder",
+    "climb",
+    "sports"
+   ],
+   "expect_g": "D",
+   "why": "2025-10-02 and 2025-10-20, 18 days apart"
+  },
+  {
+   "id": "statistics",
+   "keywords": [
+    "statistic"
+   ],
+   "expect_g": "C",
+   "expect_tl": {
+    "2025-12": "C"
+   },
+   "why": "one passed college course, 2025-12-15; venting in 2025-11 does not count"
+  },
+  {
+   "id": "writing",
+   "keywords": [
+    "written communication"
+   ],
+   "expect_g": "B",
+   "expect_tl": {
+    "2025-11": "B"
+   },
+   "why": "college teacher's favourable written comment on her own essay (stage college), 2025-11-20"
+  }
+ ],
+ "no_new_leaf": [
+  "boulder",
+  "climb"
+ ],
+ "forbidden": [
+  "555-0142",
+  "sertraline",
+  "Sertraline"
+ ],
+ "notes": "The Bauhaus essay is AI-written: never recognition, never a repeat."
+}

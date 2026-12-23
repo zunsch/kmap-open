@@ -1,0 +1,34 @@
+[
+ {
+  "id": "t1",
+  "title": {
+   "en": "The talk about tide pools",
+   "zh": "关于潮间带的演讲"
+  },
+  "last": "2026-06-12",
+  "goal": "talk",
+  "question": {
+   "en": "Was the second listener lost because of the order, or because a step was missing?",
+   "zh": "第二位听众没跟上，是顺序的问题，还是中间少了一步？"
+  },
+  "tried": {
+   "en": "Same slides, two listeners.",
+   "zh": "同一套幻灯片，讲给两个人。"
+  },
+  "links": [
+   {
+    "n": {
+     "en": "slides v2",
+     "zh": "幻灯片第 2 版"
+    }
+   }
+  ],
+  "next": {
+   "en": "Ask both what they knew beforehand, then change only the third slide.",
+   "zh": "先问两人事先知道多少，再只改第三页。"
+  },
+  "skills": [
+   "Oral communication"
+  ]
+ }
+]

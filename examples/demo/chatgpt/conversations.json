@@ -1,0 +1,1262 @@
+[
+{
+"id": "c0",
+"title": "demo 0",
+"create_time": 1736226000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m0",
+"author": {
+"role": "user"
+},
+"create_time": 1736226000.0,
+"content": {
+"parts": [
+"Why does my Python loop over a dict break when I delete keys inside it? (synthetic example 0)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c1",
+"title": "demo 1",
+"create_time": 1737003600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m1",
+"author": {
+"role": "user"
+},
+"create_time": 1737003600.0,
+"content": {
+"parts": [
+"I'm trying to prove that the square root of 2 is irrational. Here is my attempt by contradiction. (synthetic example 1)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c2",
+"title": "demo 2",
+"create_time": 1737522000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m2",
+"author": {
+"role": "user"
+},
+"create_time": 1737522000.0,
+"content": {
+"parts": [
+"What did the printing press change, besides making books cheaper? (synthetic example 2)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c3",
+"title": "demo 3",
+"create_time": 1738213200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m3",
+"author": {
+"role": "user"
+},
+"create_time": 1738213200.0,
+"content": {
+"parts": [
+"Here is my analysis of the first chapter of a novel I'm reading: the narrator never says her own name. (synthetic example 3)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c4",
+"title": "demo 4",
+"create_time": 1739336400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m4",
+"author": {
+"role": "user"
+},
+"create_time": 1739336400.0,
+"content": {
+"parts": [
+"I'm trying to prove that the square root of 2 is irrational. Here is my attempt by contradiction. (synthetic example 4)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c5",
+"title": "demo 5",
+"create_time": 1740027600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m5",
+"author": {
+"role": "user"
+},
+"create_time": 1740027600.0,
+"content": {
+"parts": [
+"What is the difference between weather and climate, in one paragraph? (synthetic example 5)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c6",
+"title": "demo 6",
+"create_time": 1740459600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m6",
+"author": {
+"role": "user"
+},
+"create_time": 1740459600.0,
+"content": {
+"parts": [
+"Can you check my reasoning: if minimum wage rises, do small shops always cut hours? (synthetic example 6)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c7",
+"title": "demo 7",
+"create_time": 1741410000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m7",
+"author": {
+"role": "user"
+},
+"create_time": 1741410000.0,
+"content": {
+"parts": [
+"I finished a watercolour of the river at dusk; the reflections came out muddy. (synthetic example 7)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c8",
+"title": "demo 8",
+"create_time": 1741924800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m8",
+"author": {
+"role": "user"
+},
+"create_time": 1741924800.0,
+"content": {
+"parts": [
+"I planted basil on the balcony last week and the leaves are turning yellow at the edges. (synthetic example 8)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c9",
+"title": "demo 9",
+"create_time": 1742616000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m9",
+"author": {
+"role": "user"
+},
+"create_time": 1742616000.0,
+"content": {
+"parts": [
+"What did the printing press change, besides making books cheaper? (synthetic example 9)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c10",
+"title": "demo 10",
+"create_time": 1743652800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m10",
+"author": {
+"role": "user"
+},
+"create_time": 1743652800.0,
+"content": {
+"parts": [
+"I'm trying to prove that the square root of 2 is irrational. Here is my attempt by contradiction. (synthetic example 10)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c11",
+"title": "demo 11",
+"create_time": 1744430400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m11",
+"author": {
+"role": "user"
+},
+"create_time": 1744430400.0,
+"content": {
+"parts": [
+"Draft of a short poem about the bus stop at 6am. The light is the only thing still awake. (synthetic example 11)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c12",
+"title": "demo 12",
+"create_time": 1744948800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m12",
+"author": {
+"role": "user"
+},
+"create_time": 1744948800.0,
+"content": {
+"parts": [
+"Summarise the main idea of supply and demand, then tell me where it fails. (synthetic example 12)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c13",
+"title": "demo 13",
+"create_time": 1745553600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m13",
+"author": {
+"role": "user"
+},
+"create_time": 1745553600.0,
+"content": {
+"parts": [
+"Summarise the main idea of supply and demand, then tell me where it fails. (synthetic example 13)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c14",
+"title": "demo 14",
+"create_time": 1746676800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m14",
+"author": {
+"role": "user"
+},
+"create_time": 1746676800.0,
+"content": {
+"parts": [
+"Is it ethical to eat meat if lab-grown meat becomes cheaper? I'll argue both sides first. (synthetic example 14)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c15",
+"title": "demo 15",
+"create_time": 1747022400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m15",
+"author": {
+"role": "user"
+},
+"create_time": 1747022400.0,
+"content": {
+"parts": [
+"I planted basil on the balcony last week and the leaves are turning yellow at the edges. (synthetic example 15)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c16",
+"title": "demo 16",
+"create_time": 1747800000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m16",
+"author": {
+"role": "user"
+},
+"create_time": 1747800000.0,
+"content": {
+"parts": [
+"What did the printing press change, besides making books cheaper? (synthetic example 16)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c17",
+"title": "demo 17",
+"create_time": 1748577600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m17",
+"author": {
+"role": "user"
+},
+"create_time": 1748577600.0,
+"content": {
+"parts": [
+"My chess opening keeps losing to the same trap. Here is the move order. (synthetic example 17)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c18",
+"title": "demo 18",
+"create_time": 1749528000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m18",
+"author": {
+"role": "user"
+},
+"create_time": 1749528000.0,
+"content": {
+"parts": [
+"Why does my Python loop over a dict break when I delete keys inside it? (synthetic example 18)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c19",
+"title": "demo 19",
+"create_time": 1750305600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m19",
+"author": {
+"role": "user"
+},
+"create_time": 1750305600.0,
+"content": {
+"parts": [
+"Draft of a short poem about the bus stop at 6am. The light is the only thing still awake. (synthetic example 19)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c20",
+"title": "demo 20",
+"create_time": 1751083200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m20",
+"author": {
+"role": "user"
+},
+"create_time": 1751083200.0,
+"content": {
+"parts": [
+"My chess opening keeps losing to the same trap. Here is the move order. (synthetic example 20)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c21",
+"title": "demo 21",
+"create_time": 1751774400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m21",
+"author": {
+"role": "user"
+},
+"create_time": 1751774400.0,
+"content": {
+"parts": [
+"I wrote a 500-word argument that cities should remove parking minimums. Here it is. (synthetic example 21)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c22",
+"title": "demo 22",
+"create_time": 1752206400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m22",
+"author": {
+"role": "user"
+},
+"create_time": 1752206400.0,
+"content": {
+"parts": [
+"Summarise the main idea of supply and demand, then tell me where it fails. (synthetic example 22)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c23",
+"title": "demo 23",
+"create_time": 1753243200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m23",
+"author": {
+"role": "user"
+},
+"create_time": 1753243200.0,
+"content": {
+"parts": [
+"What is the difference between weather and climate, in one paragraph? (synthetic example 23)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c24",
+"title": "demo 24",
+"create_time": 1753848000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m24",
+"author": {
+"role": "user"
+},
+"create_time": 1753848000.0,
+"content": {
+"parts": [
+"Draft of a short poem about the bus stop at 6am. The light is the only thing still awake. (synthetic example 24)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c25",
+"title": "demo 25",
+"create_time": 1754712000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m25",
+"author": {
+"role": "user"
+},
+"create_time": 1754712000.0,
+"content": {
+"parts": [
+"Can you check my reasoning: if minimum wage rises, do small shops always cut hours? (synthetic example 25)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c26",
+"title": "demo 26",
+"create_time": 1755489600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m26",
+"author": {
+"role": "user"
+},
+"create_time": 1755489600.0,
+"content": {
+"parts": [
+"I'm trying to prove that the square root of 2 is irrational. Here is my attempt by contradiction. (synthetic example 26)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c27",
+"title": "demo 27",
+"create_time": 1756180800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m27",
+"author": {
+"role": "user"
+},
+"create_time": 1756180800.0,
+"content": {
+"parts": [
+"What is the difference between weather and climate, in one paragraph? (synthetic example 27)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c28",
+"title": "demo 28",
+"create_time": 1756872000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m28",
+"author": {
+"role": "user"
+},
+"create_time": 1756872000.0,
+"content": {
+"parts": [
+"What did the printing press change, besides making books cheaper? (synthetic example 28)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c29",
+"title": "demo 29",
+"create_time": 1757563200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m29",
+"author": {
+"role": "user"
+},
+"create_time": 1757563200.0,
+"content": {
+"parts": [
+"I want to start learning the guitar. What should the first two weeks look like? (synthetic example 29)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c30",
+"title": "demo 30",
+"create_time": 1758340800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m30",
+"author": {
+"role": "user"
+},
+"create_time": 1758340800.0,
+"content": {
+"parts": [
+"Summarise the main idea of supply and demand, then tell me where it fails. (synthetic example 30)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c31",
+"title": "demo 31",
+"create_time": 1759032000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m31",
+"author": {
+"role": "user"
+},
+"create_time": 1759032000.0,
+"content": {
+"parts": [
+"Here is my analysis of the first chapter of a novel I'm reading: the narrator never says her own name. (synthetic example 31)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c32",
+"title": "demo 32",
+"create_time": 1759723200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m32",
+"author": {
+"role": "user"
+},
+"create_time": 1759723200.0,
+"content": {
+"parts": [
+"I planted basil on the balcony last week and the leaves are turning yellow at the edges. (synthetic example 32)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c33",
+"title": "demo 33",
+"create_time": 1760328000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m33",
+"author": {
+"role": "user"
+},
+"create_time": 1760328000.0,
+"content": {
+"parts": [
+"I planted basil on the balcony last week and the leaves are turning yellow at the edges. (synthetic example 33)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c34",
+"title": "demo 34",
+"create_time": 1761019200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m34",
+"author": {
+"role": "user"
+},
+"create_time": 1761019200.0,
+"content": {
+"parts": [
+"Summarise the main idea of supply and demand, then tell me where it fails. (synthetic example 34)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c35",
+"title": "demo 35",
+"create_time": 1761883200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m35",
+"author": {
+"role": "user"
+},
+"create_time": 1761883200.0,
+"content": {
+"parts": [
+"I built a small website that tracks my reading; the search box doesn't filter yet. (synthetic example 35)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c36",
+"title": "demo 36",
+"create_time": 1762750800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m36",
+"author": {
+"role": "user"
+},
+"create_time": 1762750800.0,
+"content": {
+"parts": [
+"I want to start learning the guitar. What should the first two weeks look like? (synthetic example 36)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c37",
+"title": "demo 37",
+"create_time": 1763442000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m37",
+"author": {
+"role": "user"
+},
+"create_time": 1763442000.0,
+"content": {
+"parts": [
+"My chess opening keeps losing to the same trap. Here is the move order. (synthetic example 37)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c38",
+"title": "demo 38",
+"create_time": 1764306000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m38",
+"author": {
+"role": "user"
+},
+"create_time": 1764306000.0,
+"content": {
+"parts": [
+"Can you check my reasoning: if minimum wage rises, do small shops always cut hours? (synthetic example 38)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c39",
+"title": "demo 39",
+"create_time": 1764651600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m39",
+"author": {
+"role": "user"
+},
+"create_time": 1764651600.0,
+"content": {
+"parts": [
+"I built a small website that tracks my reading; the search box doesn't filter yet. (synthetic example 39)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c40",
+"title": "demo 40",
+"create_time": 1765688400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m40",
+"author": {
+"role": "user"
+},
+"create_time": 1765688400.0,
+"content": {
+"parts": [
+"I wrote a 500-word argument that cities should remove parking minimums. Here it is. (synthetic example 40)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c41",
+"title": "demo 41",
+"create_time": 1766293200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m41",
+"author": {
+"role": "user"
+},
+"create_time": 1766293200.0,
+"content": {
+"parts": [
+"Why does my Python loop over a dict break when I delete keys inside it? (synthetic example 41)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c42",
+"title": "demo 42",
+"create_time": 1767157200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m42",
+"author": {
+"role": "user"
+},
+"create_time": 1767157200.0,
+"content": {
+"parts": [
+"I finished a watercolour of the river at dusk; the reflections came out muddy. (synthetic example 42)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c43",
+"title": "demo 43",
+"create_time": 1767589200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m43",
+"author": {
+"role": "user"
+},
+"create_time": 1767589200.0,
+"content": {
+"parts": [
+"Can you check my reasoning: if minimum wage rises, do small shops always cut hours? (synthetic example 43)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c44",
+"title": "demo 44",
+"create_time": 1768712400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m44",
+"author": {
+"role": "user"
+},
+"create_time": 1768712400.0,
+"content": {
+"parts": [
+"Summarise the main idea of supply and demand, then tell me where it fails. (synthetic example 44)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c45",
+"title": "demo 45",
+"create_time": 1769230800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m45",
+"author": {
+"role": "user"
+},
+"create_time": 1769230800.0,
+"content": {
+"parts": [
+"I want to start learning the guitar. What should the first two weeks look like? (synthetic example 45)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c46",
+"title": "demo 46",
+"create_time": 1770008400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m46",
+"author": {
+"role": "user"
+},
+"create_time": 1770008400.0,
+"content": {
+"parts": [
+"I'd like to write a short story someday about a lighthouse keeper. (synthetic example 46)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c47",
+"title": "demo 47",
+"create_time": 1770786000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m47",
+"author": {
+"role": "user"
+},
+"create_time": 1770786000.0,
+"content": {
+"parts": [
+"Summarise the main idea of supply and demand, then tell me where it fails. (synthetic example 47)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c48",
+"title": "demo 48",
+"create_time": 1771563600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m48",
+"author": {
+"role": "user"
+},
+"create_time": 1771563600.0,
+"content": {
+"parts": [
+"Can you check my reasoning: if minimum wage rises, do small shops always cut hours? (synthetic example 48)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c49",
+"title": "demo 49",
+"create_time": 1771995600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m49",
+"author": {
+"role": "user"
+},
+"create_time": 1771995600.0,
+"content": {
+"parts": [
+"Explain why the sky is blue without using the word scattering. (synthetic example 49)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c50",
+"title": "demo 50",
+"create_time": 1773028800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m50",
+"author": {
+"role": "user"
+},
+"create_time": 1773028800.0,
+"content": {
+"parts": [
+"Can you check my reasoning: if minimum wage rises, do small shops always cut hours? (synthetic example 50)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c51",
+"title": "demo 51",
+"create_time": 1773460800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m51",
+"author": {
+"role": "user"
+},
+"create_time": 1773460800.0,
+"content": {
+"parts": [
+"My chess opening keeps losing to the same trap. Here is the move order. (synthetic example 51)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c52",
+"title": "demo 52",
+"create_time": 1774584000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m52",
+"author": {
+"role": "user"
+},
+"create_time": 1774584000.0,
+"content": {
+"parts": [
+"How do vaccines train the immune system? Keep it simple. (synthetic example 52)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c53",
+"title": "demo 53",
+"create_time": 1775102400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m53",
+"author": {
+"role": "user"
+},
+"create_time": 1775102400.0,
+"content": {
+"parts": [
+"Is it ethical to eat meat if lab-grown meat becomes cheaper? I'll argue both sides first. (synthetic example 53)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c54",
+"title": "demo 54",
+"create_time": 1775880000.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m54",
+"author": {
+"role": "user"
+},
+"create_time": 1775880000.0,
+"content": {
+"parts": [
+"How does a sourdough starter actually work? Mine doubled overnight, then collapsed. (synthetic example 54)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c55",
+"title": "demo 55",
+"create_time": 1776657600.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m55",
+"author": {
+"role": "user"
+},
+"create_time": 1776657600.0,
+"content": {
+"parts": [
+"Here is my analysis of the first chapter of a novel I'm reading: the narrator never says her own name. (synthetic example 55)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c56",
+"title": "demo 56",
+"create_time": 1777262400.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m56",
+"author": {
+"role": "user"
+},
+"create_time": 1777262400.0,
+"content": {
+"parts": [
+"I'd like to write a short story someday about a lighthouse keeper. (synthetic example 56)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c57",
+"title": "demo 57",
+"create_time": 1777867200.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m57",
+"author": {
+"role": "user"
+},
+"create_time": 1777867200.0,
+"content": {
+"parts": [
+"Plan for a 5k: I can run 2k now without stopping. Is eight weeks realistic? (synthetic example 57)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c58",
+"title": "demo 58",
+"create_time": 1778644800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m58",
+"author": {
+"role": "user"
+},
+"create_time": 1778644800.0,
+"content": {
+"parts": [
+"What is the difference between weather and climate, in one paragraph? (synthetic example 58)"
+]
+}
+}
+}
+}
+},
+{
+"id": "c59",
+"title": "demo 59",
+"create_time": 1779508800.0,
+"mapping": {
+"m": {
+"message": {
+"id": "m59",
+"author": {
+"role": "user"
+},
+"create_time": 1779508800.0,
+"content": {
+"parts": [
+"Why does my Python loop over a dict break when I delete keys inside it? (synthetic example 59)"
+]
+}
+}
+}
+}
+}
+]

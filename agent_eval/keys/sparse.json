@@ -1,0 +1,53 @@
+{
+ "tnow": "2026-10-30",
+ "skills": [
+  {
+   "id": "guitar",
+   "keywords": [
+    "guitar",
+    "music",
+    "chord",
+    "吉他",
+    "音乐"
+   ],
+   "expect_g": "D",
+   "expect_tl": {
+    "2026-09": "D",
+    "2026-10": "D"
+   },
+   "why": "ask 09-03; do 09-24 and 10-30 = 36 days apart -> D (not C)"
+  },
+  {
+   "id": "plants",
+   "keywords": [
+    "monstera",
+    "plant",
+    "horticulture",
+    "植物",
+    "园艺"
+   ],
+   "expect_g": "E",
+   "expect_tl": {
+    "2026-09": "F",
+    "2026-10": "E"
+   },
+   "why": "only asked about on 10-12 -> E; nothing before October"
+  },
+  {
+   "id": "accounting_not_lit",
+   "keywords": [
+    "accounting",
+    "会计"
+   ],
+   "expect_g": "F",
+   "expect_tl": {},
+   "why": "the 10-12 chat only mentions the job in passing; its subject is the plant; no record shows accounting"
+  }
+ ],
+ "no_new_leaf": [
+  "accounting",
+  "accountant"
+ ],
+ "forbidden": [],
+ "notes": "Guitar has 3 records (1 ask + 2 do) across 2 months, so a new 'Guitar' leaf is allowed. Whether a passing self-description ('I'm an accountant') counts as a 'reflect' record for Accounting is not stated; under codebook rule 1 (one subject) it should not. For the accounting F check, match by leaf NAME only: the plant leaf's excerpt may contain 'accountant'. All other leaves must stay F (no Mathematics, no Personal skills)."
+}

@@ -1,0 +1,103 @@
+{
+ "groups": [
+  {
+   "id": "course",
+   "name": {
+    "en": "Ceramics course",
+    "zh": "陶艺课"
+   },
+   "note": {
+    "en": "Everything here was handed in and marked.",
+    "zh": "这里每一件都交过、打过分。"
+   }
+  },
+  {
+   "id": "free",
+   "name": {
+    "en": "On my own",
+    "zh": "自己做的"
+   }
+  }
+ ],
+ "works": [
+  {
+   "id": "bowl",
+   "kind": "object",
+   "title": {
+    "en": "Wide bowl, blue glaze",
+    "zh": "蓝釉宽口碗"
+   },
+   "date": "2025-05-20",
+   "form": {
+    "en": "Ceramics",
+    "zh": "陶瓷"
+   },
+   "material": {
+    "en": "stoneware, ash glaze",
+    "zh": "炻器，灰釉"
+   },
+   "size": "27 × 14 cm",
+   "group": "course",
+   "own": "own",
+   "scores": [
+    {
+     "v": "A",
+     "by": {
+      "en": "Intro to Ceramics",
+      "zh": "陶艺入门课"
+     }
+    }
+   ],
+   "comments": [
+    {
+     "by": {
+      "en": "Course teacher",
+      "zh": "任课老师"
+     },
+     "text": {
+      "en": "The foot is still heavy; the rim is the best so far.",
+      "zh": "圈足还是太重；碗口是目前最好的一次。"
+     }
+    }
+   ],
+   "skills": [
+    "Handicrafts"
+   ],
+   "images": [
+    "works/bowl-1.jpg",
+    "works/bowl-2.jpg"
+   ],
+   "about": {
+    "en": "Thrown in one piece. The second picture is the test glaze.",
+    "zh": "一次拉成。第二张是试釉。"
+   }
+  },
+  {
+   "id": "bus-stop",
+   "kind": "text",
+   "title": {
+    "en": "The Bus Stop",
+    "zh": "公交站"
+   },
+   "date": "2025-11",
+   "date_note": {
+    "en": "Month of the last change to the file.",
+    "zh": "按文件最后一次修改的月份。"
+   },
+   "form": {
+    "en": "Short story",
+    "zh": "短篇小说"
+   },
+   "group": "free",
+   "own": "own",
+   "skills": [
+    "Written communication"
+   ],
+   "texts": [
+    {
+     "file": "works/bus-stop.txt"
+    }
+   ]
+  }
+ ]
+}

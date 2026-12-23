@@ -1,0 +1,2194 @@
+{
+ "v4.html": [
+  [
+   "越高：越亮、越暖、越大、环越多。C 以上来自作品评分、和真实文章的比较、考试、看过作品的人，或这项技能自己的标准；写着\"未测\"的只说明做过几次，或上过那门课",
+   "Higher: brighter, warmer, larger, more rings. From C up, a level comes from rated work, a comparison with graded essays, an exam, someone who saw the work, or the skill's own standard; \"not measured\" only says how often it was done, or that the course was taken"
+  ],
+  [
+   "const GN={F:'未点亮',E:'碰过',D:'做过',C:'熟手',B:'精英',A:'成体系'}",
+   "const GN={F:'Unlit',E:'Touched',D:'Done',C:'Skilled',B:'Advanced',A:'Systematic'}"
+  ],
+  [
+   "目标</small>",
+   "target</small>"
+  ],
+  [
+   "往右拖进未来时，亮起来的是规划里的目标，不是预测，也不算进等级。点一下换成按过去的趋势。",
+   "Drag right into the future: what lights up are targets from the plan, not predictions, and they do not count toward your level. Click to use past trends instead."
+  ],
+  [
+   "<html lang=\"zh",
+   "<html lang=\"en"
+  ],
+  [
+   "<title>知识地图：通识树与我的树</title>",
+   "<title>Knowledge map: the knowledge tree and my tree</title>"
+  ],
+  [
+   "<h1>知识地图</h1>",
+   "<h1>Knowledge map</h1>"
+  ],
+  [
+   "class=\"on\">通识树<kbd>",
+   "class=\"on\">Knowledge tree<kbd>"
+  ],
+  [
+   "data-v=\"R\">我的树<kbd>",
+   "data-v=\"R\">My tree<kbd>"
+  ],
+  [
+   "<h3>显示</h3>",
+   "<h3>Show</h3>"
+  ],
+  [
+   "<span>连到我的树<kbd>",
+   "<span>Links to my tree<kbd>"
+  ],
+  [
+   "<span>未点亮的<kbd>",
+   "<span>Unlit nodes<kbd>"
+  ],
+  [
+   "<span>隐性兴趣<kbd>",
+   "<span>Hidden interests<kbd>"
+  ],
+  [
+   "<span>自转<kbd>空格</kbd>",
+   "<span>Auto-rotate<kbd>Space</kbd>"
+  ],
+  [
+   ">视角</h3>",
+   ">View</h3>"
+  ],
+  [
+   "<span>看通识树<kbd>",
+   "<span>Knowledge tree<kbd>"
+  ],
+  [
+   "<span>看我的树<kbd>",
+   "<span>My tree<kbd>"
+  ],
+  [
+   "<span>两棵一起<kbd>",
+   "<span>Both trees<kbd>"
+  ],
+  [
+   "aria-label=\"播放\"",
+   "aria-label=\"Play\""
+  ],
+  [
+   "<div class=\"tlnow\">现在</div>",
+   "<div class=\"tlnow\">Now</div>"
+  ],
+  [
+   "title=\"未来怎么推\">按计划<",
+   "title=\"How the future is projected\">By plan<"
+  ],
+  [
+   "等级（越亮越高）",
+   "Level (brighter means higher)"
+  ],
+  [
+   "越高：越亮、越暖、越大、环越多",
+   "Higher: brighter, warmer, larger, more rings"
+  ],
+  [
+   "未点亮：这个领域有，你还没做",
+   "Unlit: the field has it, you have not done it yet"
+  ],
+  [
+   "亮白粗线：你最强的一条线",
+   "Thick white line: your strongest line"
+  ],
+  [
+   "闪烁虚线圈 / 虚线方向：隐性兴趣，你没说过但反复出现",
+   "Blinking dashed ring or direction: a hidden interest, never named by you but recurring"
+  ],
+  [
+   "左边是通识树：按学科能列的都列出来。右边是我的树：把你点亮的技能综合起来。全部等级来自证据；方块上的数字是下面点亮了几项。",
+   "Left is the knowledge tree: every subject that can be listed. Right is my tree: your lit skills combined upward. Every level comes from evidence; the number on a box is how many skills below it are lit."
+  ],
+  [
+   "<kbd>拖动</kbd> 旋转",
+   "<kbd>Drag</kbd> rotate"
+  ],
+  [
+   "<kbd>右键拖</kbd> 平移",
+   "<kbd>Right-drag</kbd> pan"
+  ],
+  [
+   "<kbd>滚轮</kbd> 缩放",
+   "<kbd>Scroll</kbd> zoom"
+  ],
+  [
+   "<kbd>点节点</kbd> 看连回根的路径、它连到哪里",
+   "<kbd>Click a node</kbd> its path to the root and what it links to"
+  ],
+  [
+   "</kbd> 两棵树之间切换",
+   "</kbd> switch between the trees"
+  ],
+  [
+   "</kbd> 播放时间线",
+   "</kbd> play the timeline"
+  ],
+  [
+   "</kbd> 钉在现在，看未来",
+   "</kbd> pin to now, look ahead"
+  ],
+  [
+   "</kbd> 重播生长",
+   "</kbd> replay the growth"
+  ],
+  [
+   "</kbd> 前后一个月",
+   "</kbd> one month back or forward"
+  ],
+  [
+   "</kbd> 取消",
+   "</kbd> cancel"
+  ],
+  [
+   "</kbd> 复位",
+   "</kbd> reset"
+  ],
+  [
+   "<h2>我是谁</h2>",
+   "<h2>Who I am</h2>"
+  ],
+  [
+   "const GN={F:'未点亮',E:'碰过',D:'做过',C:'反复做过',B:'有外部认可',A:'成体系'}",
+   "const GN={F:'Unlit',E:'Touched',D:'Done',C:'Repeated',B:'Recognized',A:'Systematic'}"
+  ],
+  [
+   "RL.n='通识'",
+   "RL.n='Knowledge'"
+  ],
+  [
+   "{n:DIRS.length?'其他综合':'领域综合',",
+   "{n:DIRS.length?'Other combinations':'Field combinations',"
+  ],
+  [
+   "{n:'最强技能组合',",
+   "{n:'Strongest skill combinations',"
+  ],
+  [
+   "const LVN={'做过':'做过的组合','相邻':'相邻：差一步','没碰过':'还没碰过'}",
+   "const LVN={'做过':'Combinations done','相邻':'Adjacent: one step away','没碰过':'Not touched yet'}"
+  ],
+  [
+   "c.m.join('＋')",
+   "c.m.join(' + ')"
+  ],
+  [
+   "{n:'底子',",
+   "{n:'Foundations',"
+  ],
+  [
+   "s.dom||'其他'",
+   "s.dom||'Other'"
+  ],
+  [
+   ">推测</small>",
+   ">projected</small>"
+  ],
+  [
+   ">无证据</small>",
+   ">no evidence</small>"
+  ],
+  [
+   "${f[0]} 起</small>",
+   "from ${f[0]}</small>"
+  ],
+  [
+   " // 组合取最弱一环",
+   " // a combination is only as strong as its weakest skill"
+  ],
+  [
+   "' · 按计划推演':' · 按趋势推测'):t===TNOW?' · 现在':''",
+   "' · projected by plan':' · projected by trend'):t===TNOW?' · now':''"
+  ],
+  [
+   "{F:'未入门',E:'新手',D:'学徒',C:'熟手',B:'精英',A:'大师'}",
+   "{F:'Not started',E:'Novice',D:'Apprentice',C:'Journeyman',B:'Advanced',A:'Master'}"
+  ],
+  [
+   "${past?'已长出':'点亮'} <b>${lit}</b>${past?' 项':'/'+LL.length} · 经验 <b>",
+   "${past?'Grown':'Lit'} <b>${lit}</b>${past?'':'/'+LL.length} · XP <b>"
+  ],
+  [
+   ">未成形 ${litc}",
+   ">not formed ${litc}"
+  ],
+  [
+   ">未成形</small>",
+   ">not formed</small>"
+  ],
+  [
+   ">最强</small>",
+   ">strongest</small>"
+  ],
+  [
+   "${n.S.works} 件</small>",
+   "${n.S.works} works</small>"
+  ],
+  [
+   "<small>隐性 · ${n.P.rows} 次</small>",
+   "<small>hidden · ${n.P.rows}×</small>"
+  ],
+  [
+   "'<b>通识树</b> · 按学科能列的都列出来，暗的是还没点亮'",
+   "'<b>Knowledge tree</b> · every subject that can be listed; dark ones are not lit yet'"
+  ],
+  [
+   "'<b>我的树</b> · 你点亮的技能往上综合，亮白粗线是最强的一条'",
+   "'<b>My tree</b> · your lit skills combined upward; the thick white line is the strongest'"
+  ],
+  [
+   "'<b>两棵树</b> · 中间的线：左边点亮的技能连到右边'",
+   "'<b>Both trees</b> · the lines in the middle link lit skills on the left to the right'"
+  ],
+  [
+   "从你最强的技能出发去组合，而不是从做过的作品出发。实线是做过的，虚线是还没做过的。",
+   "Combinations start from your strongest skills, not from finished work. Solid lines have been done; dashed lines have not."
+  ],
+  [
+   "只是把技能放在一起的话，组合数是有限的：${KD.scn} 项技能最多 ${Math.pow(2,KD.scn)-1} 种。能不能长出新东西，要看真的做出来以后，有没有出现单独哪一项都没有的能力。",
+   "Putting skills together gives only a limited number of combinations: ${KD.scn} skills give at most ${Math.pow(2,KD.scn)-1}. Whether something new grows depends on whether, once it is really made, an ability appears that no single skill has."
+  ],
+  [
+   "光线连到的是推出这一条的技能。",
+   "The light lines lead to the skills this one is inferred from."
+  ],
+  [
+   "打开我是谁 →",
+   "Open Who I am →"
+  ],
+  [
+   "<span>下面点亮的技能</span>",
+   "<span>Lit skills below</span>"
+  ],
+  [
+   "<span>状态</span><span>还没点亮</span>",
+   "<span>Status</span><span>Not lit yet</span>"
+  ],
+  [
+   "<span>等级</span>",
+   "<span>Level</span>"
+  ],
+  [
+   "L.e1[0].slice(0,7),'旧证据'",
+   "L.e1[0].slice(0,7),'older evidence'"
+  ],
+  [
+   "${esc(TT.slice(0,7))} 时还没亮：找到的最早一条证据是 ${esc(f[0])}（${esc(f[1])}），在这之前没有做过或问过它的记录。",
+   "Not lit yet in ${esc(TT.slice(0,7))}. The earliest evidence found is ${esc(f[0])} (${esc(f[1])}); before that there is no record of doing or asking about it."
+  ],
+  [
+   "${esc(TT.slice(0,7))} 时还没亮：最早的证据是 ${esc(f[0])}（${esc(f[1])}），但那时的材料还不够一个等级。",
+   "Not lit yet in ${esc(TT.slice(0,7))}. The earliest evidence is ${esc(f[0])} (${esc(f[1])}), but the material at that time was not enough for a level."
+  ],
+  [
+   "没有任何证据。技能树网站上写的是 ${esc(L.siteG)}，但证据库里一条都没有，所以这里不点亮。",
+   "No evidence at all. The skill-tree site says ${esc(L.siteG)}, but the evidence has nothing, so it is not lit here."
+  ],
+  [
+   "网站上写的是 ${esc(L.siteG)}，按证据是 ${esc(L.g0)}。",
+   "The site says ${esc(L.siteG)}; the evidence says ${esc(L.g0)}."
+  ],
+  [
+   "<span>最早的证据</span>",
+   "<span>Earliest evidence</span>"
+  ],
+  [
+   "<span>最近的证据</span>",
+   "<span>Latest evidence</span>"
+  ],
+  [
+   "<span>证据总数</span><span>${L.en} 条</span>",
+   "<span>Evidence in total</span><span>${L.en}</span>"
+  ],
+  [
+   "<span>等级变化</span>",
+   "<span>Level changes</span>"
+  ],
+  [
+   "没有带日期的证据。",
+   "No dated evidence."
+  ],
+  [
+   "<span>证据上限 / 质量</span>",
+   "<span>Evidence cap / quality</span>"
+  ],
+  [
+   "i.q||'没法评'",
+   "i.q||'not ratable'"
+  ],
+  [
+   "<span>证据条数</span>",
+   "<span>Evidence items</span>"
+  ],
+  [
+   "<span>下面</span><span>${n.kids.length} 项</span>",
+   "<span>Below</span><span>${n.kids.length}</span>"
+  ],
+  [
+   "'做过':'这几项在同一件作品或同一份文字里一起出现过，每一对都有。'",
+   "'做过':'Every pair of these has appeared together in the same piece of work or writing.'"
+  ],
+  [
+   "'相邻':'这几项没有全部进过同一件作品，但它们所在的系在你的作品里交叉过，差一步。'",
+   "'相邻':'These have not all been in one piece of work, but their fields have crossed in your work: one step away.'"
+  ],
+  [
+   "'没碰过':'这几项都是你的强项，但证据里几乎没有它们一起出现的痕迹。'",
+   "'没碰过':'These are all strengths of yours, but the evidence shows almost no trace of them together.'"
+  ],
+  [
+   "组合上限（取最弱的一项）",
+   "Combination cap (the weakest skill)"
+  ],
+  [
+   "两两之间直接一起出现过",
+   "Pairs that appeared together"
+  ],
+  [
+   "<p>成员：</p>",
+   "<p>Members:</p>"
+  ],
+  [
+   "<span>综合等级</span>",
+   "<span>Combined level</span>"
+  ],
+  [
+   "<span>同时用到这两系的作品</span><span>${S.works} 件</span>",
+   "<span>Works using both fields</span><span>${S.works}</span>"
+  ],
+  [
+   "<span>时间跨度</span><span>${S.first} 到 ${S.last}（${S.span} 天）</span>",
+   "<span>Time span</span><span>${S.first} to ${S.last} (${S.span} days)</span>"
+  ],
+  [
+   "<span>外部认可</span><span>${S.ext?'有':'没有'}</span>",
+   "<span>External recognition</span><span>${S.ext?'yes':'no'}</span>"
+  ],
+  [
+   "<p>用得最多的技能：</p>",
+   "<p>Most-used skills:</p>"
+  ],
+  [
+   "<p>你问过、开过头，但还没做深的：</p>",
+   "<p>Asked about or started, but not yet gone deep:</p>"
+  ],
+  [
+   "${g} · 问过 ${c} 次",
+   "${g} · asked ${c}×"
+  ],
+  [
+   ".join('、')",
+   ".join(', ')"
+  ],
+  [
+   "你没有直接说过想学${esc(P.n)}，但它在你的证据里反复出现：",
+   "You never said you want to learn ${esc(P.n)}, but it keeps showing up in your evidence:"
+  ],
+  [
+   "<span>出现次数</span><span>${P.rows} 条证据</span>",
+   "<span>Occurrences</span><span>${P.rows} items</span>"
+  ],
+  [
+   "<span>分布</span><span>${P.months} 个月，${P.first} 到 ${P.last}</span>",
+   "<span>Spread</span><span>${P.months} months, ${P.first} to ${P.last}</span>"
+  ],
+  [
+   "<span>出现的场景</span>",
+   "<span>Contexts</span>"
+  ],
+  [
+   "<span>具体方向</span>",
+   "<span>Specific direction</span>"
+  ],
+  [
+   "<span>兴趣阶段</span>",
+   "<span>Interest phase</span>"
+  ],
+  [
+   "<span>现在的等级</span>",
+   "<span>Current level</span>"
+  ],
+  [
+   "P.best==='F'?'未点亮'",
+   "P.best==='F'?'Unlit'"
+  ],
+  [
+   "<span>现在能不能直接学</span>",
+   "<span>Ready to learn it now</span>"
+  ],
+  [
+   "一起出现的强项：",
+   "Strengths that appear with it: "
+  ],
+  [
+   "按证据算，这是你最合适的一条。",
+   "By the evidence, this is your best fit."
+  ],
+  [
+   "<span>合适度</span>",
+   "<span>Fit</span>"
+  ],
+  [
+   "<span>需要的综合（平均）</span>",
+   "<span>Required combinations (average)</span>"
+  ],
+  [
+   "<span>关键技能（平均）</span>",
+   "<span>Key skills (average)</span>"
+  ],
+  [
+   "<p>关键技能：</p>",
+   "<p>Key skills:</p>"
+  ],
+  [
+   "来源：${esc(KD.meta.src)}，${esc(KD.meta.made)} 计算。",
+   "Source: ${esc(KD.meta.src)}, computed ${esc(KD.meta.made)}."
+  ],
+  [
+   ">用在：${",
+   ">Used in: ${"
+  ],
+  [
+   "隐性兴趣：属于「${esc(n.lat)}」。你没点亮它，但相关的问题在证据里反复出现。",
+   "Hidden interest, part of \"${esc(n.lat)}\". You have not lit it, but related questions keep coming up in the evidence."
+  ],
+  [
+   "'去我的树看它 →':'← 回通识树'",
+   "'See it in my tree →':'← Back to the knowledge tree'"
+  ],
+  [
+   "'已加入（看研究力）'",
+   "'Added (see Research)'"
+  ],
+  [
+   "'未来：按规划'",
+   "'Future: by plan'"
+  ],
+  [
+   "'未来：按趋势'",
+   "'Future: by trend'"
+  ],
+  [
+   "它只影响时间线拖到\"现在\"右边的部分。",
+   "It only affects the part of the timeline to the right of \"now\"."
+  ],
+  [
+   "const RR=mk({side:'R',n:'我的树',",
+   "const RR=mk({side:'R',n:'My tree',"
+  ],
+  [
+   "<small style=\"color:#bfe9ff\">隐性兴趣</small>",
+   "<small style=\"color:#bfe9ff\">hidden interest</small>"
+  ],
+  [
+   "${litc}/${lm.length} 项</small>",
+   "${litc}/${lm.length}</small>"
+  ],
+  [
+   "(n.side==='L'?'通识树':'我的树')",
+   "(n.side==='L'?'Knowledge tree':'My tree')"
+  ],
+  [
+   "if(n.SC)t+=`<small>${n.sclv}</small>`",
+   "if(n.SC)t+=`<small>${({'做过':'done','相邻':'adjacent','没碰过':'not touched'})[n.sclv]||n.sclv}</small>`"
+  ],
+  [
+   "<span>状态</span><span>${n.sclv}</span>",
+   "<span>Status</span><span>${({'做过':'done','相邻':'adjacent','没碰过':'not touched'})[n.sclv]||n.sclv}</span>"
+  ],
+  [
+   "<button data-v=\"vi\">我是谁<kbd>3</kbd></button><button data-v=\"vw\">作品<kbd>4</kbd></button><button data-v=\"vg\">成绩轴</button>",
+   "<button data-v=\"vi\">Who I am<kbd>3</kbd></button><button data-v=\"vw\">Works<kbd>4</kbd></button><button data-v=\"vg\">Grade axis</button>"
+  ],
+  [
+   "cN.n='作品方向：'+(S.main?S.main.p.cls:'未定')",
+   "cN.n='Work direction: '+(S.main?S.main.p.cls:'not set')"
+  ],
+  [
+   "往右拖进未来时，技能按默认规划的每周时间涨级。点一下换成按过去的趋势。",
+   "Dragging right into the future, skills level up by the weekly hours of the default plan. Click to switch to past trends."
+  ],
+  [
+   "分数换算：E 1，D 2，C 3，B 4。合适度是",
+   "Scores: E 1, D 2, C 3, B 4. Fit is the average of the "
+  ],
+  [
+   "正在形成的个人兴趣",
+   "an emerging individual interest"
+  ],
+  [
+   "种：做过 $",
+   " in all: done $"
+  ],
+  [
+   "，没碰过 $",
+   ", not touched $"
+  ],
+  [
+   "，相邻 $",
+   ", adjacent $"
+  ],
+  [
+   "需要的综合",
+   "required combinations"
+  ],
+  [
+   "关键技能",
+   "key skills"
+  ],
+  [
+   "'做过'",
+   "'Done'"
+  ],
+  [
+   "'相邻'",
+   "'Adjacent'"
+  ],
+  [
+   "'没碰过'",
+   "'Not touched'"
+  ],
+  [
+   "<span>实测</span><span><b>${n.g}+</b>：实测 ${I.q}，${why}</span>",
+   "<span>Measured</span><span><b>${n.g}+</b>: measured ${I.q}, ${why}</span>"
+  ],
+  [
+   "'但只在很短的时间里做过；相隔 45 天以上再做一次，上限就到 C'",
+   "'but it was done only within a short time; do it again at least 45 days later and the cap rises to C'"
+  ],
+  [
+   "'几件作品到了，还缺能连成整体的一批，所以先给 '+n.g",
+   "'single works reach it, a body of work that holds together is still missing, so it is given '+n.g+' for now'"
+  ],
+  [
+   "'但还只问过，没有做过'",
+   "'but so far it has only been asked about, not done'"
+  ],
+  [
+   "，",
+   ", "
+  ],
+  [
+   "。",
+   ". "
+  ],
+  [
+   "：",
+   ": "
+  ],
+  [
+   "、",
+   ", "
+  ],
+  [
+   "怎么来的: 每条证据都标了它背后用到的学科, 哪怕你没说出口",
+   "Where it comes from: every item of evidence is tagged with the subjects it draws on, even unspoken"
+  ],
+  [
+   "\"required combinations\"和\"key skills\"两个平均数再平均. ",
+   "\"required combinations\" and \"key skills\" averages. "
+  ],
+  [
+   "先修按标准课程判断. ",
+   "Prerequisites follow standard curricula. "
+  ],
+  [
+   "怎么算的: 一条证据如果同时涉及两个系",
+   "How it is computed: if one item of evidence involves two domains"
+  ],
+  [
+   ", 就算这两个系综合了一次. 至少 2 件, 跨 45 天以上是 C, 再有一件跨这两个系的作品达到大学水平是 B. 质量取用得最多的 6 项技能等级的中位数, 最后取两者中较低的. ",
+   ", those two domains count as combined once. At least 2 items across 45+ days is C; one work across both domains that reaches college level on top is B. Quality is the median level of the 6 most used skills; the final level is the lower of the two. "
+  ],
+  [
+   "'往右拖进未来时, '+TX('trend_tip')+', 不看你的规划. 点一下换回按规划. ",
+   "'Dragging right into the future '+TX('trend_tip')+', ignoring your plan. Click to switch back to the plan. "
+  ],
+  [
+   "兴趣阶段按 Hidi 和 Renninger 的四阶段模型粗分: 在 3 个以上月份, 跨半年以上, 2 种以上场景里出现, 算\"",
+   "Interest stage roughly follows Hidi and Renninger's four-phase model: appearing in 3+ months, over half a year, in 2+ settings counts as \""
+  ]
+ ],
+ "ui.js": [
+  [
+   "// ===== 我是谁 / 研究力：角色面板、进场动画、统一配色 =====",
+   "// ===== Who I am / Research: hero panels, entrance animation, shared colours ====="
+  ],
+  [
+   "(C?C.p.cls:'未定')",
+   "(C?C.p.cls:'undecided')"
+  ],
+  [
+   "<span>当期主修 <b>",
+   "<span>Current focus <b>"
+  ],
+  [
+   "<span>经验 <b style=\"color:#fff\" data-cu=\"${L.xp}\">${L.xp}</b> · 下一级还差 ${10-L.xp%10}</span><span>阶位 ${L.rank} · 点亮 ${L.lit}/${L.tot}</span>",
+   "<span>XP <b style=\"color:#fff\" data-cu=\"${L.xp}\">${L.xp}</b> · ${10-L.xp%10} to next level</span><span>Rank ${L.rank} · lit ${L.lit}/${L.tot}</span>"
+  ],
+  [
+   "<small>今日研究点</small>",
+   "<small>RESEARCH POINTS TODAY</small>"
+  ],
+  [
+   "<span>按\"今天\"的输入</span>",
+   "<span>from today's inputs</span>"
+  ],
+  [
+   "一年后的路线 · ${now!=null?`现在 Lv ${now} → `:''}一年后 Lv ${last}",
+   "Route for the next year · ${now!=null?`now Lv ${now} → `:''}in a year Lv ${last}"
+  ],
+  [
+   "<title>${k} 自己学 ${Math.round(sr*100)}%</title>",
+   "<title>${k} own learning ${Math.round(sr*100)}%</title>"
+  ],
+  [
+   "<title>${k} 交给 AI ${Math.round(ar*100)}%</title>",
+   "<title>${k} handed to AI ${Math.round(ar*100)}%</title>"
+  ],
+  [
+   "<h3>学习与执行 <small>按季度，到 ${T7}；只算你自己参与的记录</small></h3>",
+   "<h3>Learning and doing <small>by quarter, up to ${T7}; only records you took part in</small></h3>"
+  ],
+  [
+   "</span> 这一季记录里自己学（不是让 AI 代做）的比例　<span",
+   "</span> share of this quarter's records where you learned yourself (not AI doing it)　<span"
+  ],
+  [
+   "</span> 交给 AI 代写、代答的比例　<span",
+   "</span> share handed to AI to write or answer　<span"
+  ],
+  [
+   "esc(RN[r]||'其他')",
+   "esc(RN[r]||'Other')"
+  ],
+  [
+   "<title>${a.p.n}：${a.lit}/${a.n} 点亮，最好三项平均 ${a.val.toFixed(1)}</title>",
+   "<title>${a.p.n}: ${a.lit}/${a.n} lit, best three average ${a.val.toFixed(1)}</title>"
+  ],
+  [
+   "<h3>全学科雷达 <small>${N} 个分支，到 ${t.slice(0,7)}；点亮 ${lit} 个</small></h3>",
+   "<h3>All-subject radar <small>${N} branches, up to ${t.slice(0,7)}; ${lit} lit</small></h3>"
+  ],
+  [
+   ">分支点亮</text>",
+   ">branches lit</text>"
+  ],
+  [
+   "　",
+   "   "
+  ],
+  [
+   "${C?`<span>作品方向 <b>${esc(C.p.cls)}</b></span>`:''}${S.sub?`<span>第二作品方向 <b>${esc(S.sub.p.cls)}</b></span>`:''}",
+   "${C?`<span>Work direction <b>${esc(C.p.cls)}</b></span>`:''}${S.sub?`<span>Second work direction <b>${esc(S.sub.p.cls)}</b></span>`:''}"
+  ],
+  [
+   "每根柱子是通识树里的一个分支，长度是这个分支里最好三项技能的平均等级（E 到 A），颜色同等级色。没点亮的分支只剩一个空圈。外圈色带和大字是 ${(window.REGIONS||[]).length} 个领域。鼠标停在柱子上看分支名和数字。",
+   "Each bar is a branch of the knowledge tree; its length is the average level of the branch’s best three skills (E to A), coloured by level. Unlit branches show only an empty ring. The outer colour band and large labels are the ${(window.REGIONS||[]).length} fields. Hover a bar to see the branch name and number."
+  ],
+  [
+   "卡住、放弃",
+   "stuck or dropped"
+  ],
+  [
+   "记下\"做完\"和\"stuck or dropped\"的次数",
+   "counts of \"finished\" and \"stuck or dropped\""
+  ],
+  [
+   "<span>称号 <b>",
+   "<span>Title <b>"
+  ]
+ ],
+ "idview.js": [
+  [
+   "经验：每项技能按等级计分（E 1、D 2、C 3、B 4、A 5），每 10 点一级。它量的是铺得多广，不是能力高低。阶位取点亮技能的中位数，没测过的最多按 D 算。",
+   "XP: each skill scores by level (E 1, D 2, C 3, B 4, A 5); every 10 points is a level. It measures how widely you have spread, not how good you are. Rank is the median of lit skills; one never measured counts as D at most."
+  ],
+  [
+   "每一系取最好的 5 项技能平均，满分 5；下面是这 5 项各自的等级，没测过的最多按 D 算。",
+   "Average of the best 5 skills in each field, out of 5. The letters below are those 5 skills; one never measured counts as D at most. "
+  ],
+  [
+   "未来的部分不算进来：目标要做完、评过才算。",
+   "The future is not counted: a target counts only once the work is done and rated."
+  ],
+  [
+   "'（未来部分只是目标，不算进等级。）'",
+   "' (Anything in the future is a target and is not counted.)'"
+  ],
+  [
+   "<b>${esc(s.verdict)}</b>。${esc(s.why)}",
+   "<b>${esc(s.verdict)}</b>. ${esc(s.why)}"
+  ],
+  [
+   "// ================= 我是谁：每个时间点都从当时的证据重新算 =================",
+   "// ================= Who I am: recomputed at every point in time from the evidence up to then ================="
+  ],
+  [
+   "{F:'未入门',E:'新手',D:'学徒',C:'熟手',B:'精英',A:'大师'}",
+   "{F:'Not started',E:'Novice',D:'Apprentice',C:'Journeyman',B:'Advanced',A:'Master'}"
+  ],
+  [
+   "return `到 ${ym(t)} 为止，证据库里还几乎没有你的记录。`",
+   "return `Up to ${ym(t)} there are almost no records of you in the evidence.`"
+  ],
+  [
+   "let a=`到 ${ym(t)}，你点亮了 ${S.ST.lit} 项技能（Lv ${S.ST.lv}，阶位 ${S.ST.rank} ${RN[S.ST.rank]}）。`",
+   "let a=`By ${ym(t)} you have lit ${S.ST.lit} skills (Lv ${S.ST.lv}, rank ${S.ST.rank} ${RN[S.ST.rank]}). `"
+  ],
+  [
+   "a+=`最高的一系是 ${top[0][0]}（${top[0][1].toFixed(1)}），最低的是 ${top[top.length-1][0]}（${top[top.length-1][1].toFixed(1)}）。`",
+   "a+=`Highest field: ${top[0][0]} (${top[0][1].toFixed(1)}); lowest: ${top[top.length-1][0]} (${top[top.length-1][1].toFixed(1)}). `"
+  ],
+  [
+   "a+=`最常见的思维习惯是 ${S.title}。`",
+   "a+=`Your most common habit is ${S.title}. `"
+  ],
+  [
+   "a+='（未来部分按规划推演。）'",
+   "a+='(The future part is projected from the plan.)'"
+  ],
+  [
+   "${p[1]!==p[0]?' 到 '+esc(p[1]):''}：${esc(p[2])}",
+   "${p[1]!==p[0]?' to '+esc(p[1]):''}: ${esc(p[2])}"
+  ],
+  [
+   "\">时间：<b>${ym(t)}</b>${fut?' · 按规划推演':t===TNOW?' · 现在':''}<span>在 3D 页面拖时间线，或按 , 和 . 前后移动。这一页所有内容都按这个时间点之前的证据重算。</span>",
+   "\">Time: <b>${ym(t)}</b>${fut?' · projected by plan':t===TNOW?' · now':''}<span>Drag the timeline on the 3D page, or press , and . to move. Everything on this page is recomputed from evidence before this point.</span>"
+  ],
+  [
+   "<h3>一句话：我是谁</h3>",
+   "<h3>In one paragraph: who I am</h3>"
+  ],
+  [
+   "这段话是按上面的数据自动拼出来的，换一个时间点就会重算。",
+   "This paragraph is assembled from the data above and recomputed for any point in time."
+  ],
+  [
+   "<span>经验 ${L.xp} · 阶位 ${L.rank} ${RN[L.rank]} · 点亮 ${L.lit}/${L.tot}</span>",
+   "<span>XP ${L.xp} · rank ${L.rank} ${RN[L.rank]} · lit ${L.lit}/${L.tot}</span>"
+  ],
+  [
+   "每项技能按等级计分：E 1、D 2、C 3、B 4、A 5；总分是经验，每 10 点升一级。阶位取点亮技能等级的中位数。",
+   "Each skill scores by level: E 1, D 2, C 3, B 4, A 5. The total is XP; every 10 points is a level. Rank is the median level of lit skills."
+  ],
+  [
+   "<h4>属性（到 ${ym(t)}）</h4>",
+   "<h4>Attributes (up to ${ym(t)})</h4>"
+  ],
+  [
+   "每一系取最好的 5 项技能平均，满分 5。${fut?'浅色是现在，亮色是预测；只有你分配了时间的系才会涨。':''}",
+   "Each field is the average of its best 5 skills, out of 5. ${fut?'Faint is now, bright is projected; only fields you gave time to go up.':''}"
+  ],
+  [
+   "<h4>思维水平（到 ${Math.min(+t.slice(0,4),+TNOW.slice(0,4))} 年为止的记录）</h4>",
+   "<h4>Thinking level (records up to ${Math.min(+t.slice(0,4),+TNOW.slice(0,4))})</h4>"
+  ],
+  [
+   "${k.cnt} 条记录</p>",
+   "${k.cnt} records</p>"
+  ],
+  [
+   "当时其他综合：${S.P.slice(0,6).filter(x=>x!==C&&x!==S.sub).map(x=>`${x.p.doms.join('×')} ${'FEDCBA'[x.g]}（${x.n}）`).join('、')}",
+   "Other crossings then: ${S.P.slice(0,6).filter(x=>x!==C&&x!==S.sub).map(x=>`${x.p.doms.join('×')} ${'FEDCBA'[x.g]} (${x.n})`).join(', ')}"
+  ],
+  [
+   "<h4>到 ${ym(t)} 为止的依据</h4>",
+   "<h4>Evidence up to ${ym(t)}</h4>"
+  ],
+  [
+   "<h4>为什么能这样推</h4><p>${esc(I.core.warrant)}",
+   "<h4>Why this follows</h4><p>${esc(I.core.warrant)}"
+  ],
+  [
+   "<h3>思想坐标（到 ${ym(t)}）</h3>",
+   "<h3>Coordinates (up to ${ym(t)})</h3>"
+  ],
+  [
+   "<i class=\"d own\"></i>你自己写的</span><span><i class=\"d ai\"></i>AI 成文</span><span><i class=\"d q\"></i>提问</span>",
+   "<i class=\"d own\"></i>your own writing</span><span><i class=\"d ai\"></i>written by AI</span><span><i class=\"d q\"></i>question</span>"
+  ],
+  [
+   "{稳:'当前稳定',弱:'证据弱',过时:'已过时',无:'还没有证据'}",
+   "{稳:'stable now',弱:'weak evidence',过时:'out of date',无:'no evidence yet'}"
+  ],
+  [
+   "esc(s.axis)+'：还没有'",
+   "esc(s.axis)+': none yet'"
+  ],
+  [
+   "到这时有 ${x.n} 条证据；最近一年里自己写的 ${x.pts.filter(p=>(new Date(t)-new Date(p[0]))/864e5<=365&&p[1]>=.7).length} 条。",
+   "${x.n} items of evidence by then; ${x.pts.filter(p=>(new Date(t)-new Date(p[0]))/864e5<=365&&p[1]>=.7).length} of your own in the last year."
+  ],
+  [
+   "<h3>你真正想要的</h3>",
+   "<h3>What you really want</h3>"
+  ],
+  [
+   "<p>到 ${ym(t)} 为止，支持这一条的证据还不到 3 条（现在是 ${wOn.length} 条），推不出来。</p>",
+   "<p>Up to ${ym(t)} there are fewer than 3 items supporting this (now ${wOn.length}), so it cannot be inferred.</p>"
+  ],
+  [
+   "<h4>为什么能这样推</h4><p>${esc(I.want.warrant)}",
+   "<h4>Why this follows</h4><p>${esc(I.want.warrant)}"
+  ],
+  [
+   "<h3>未来道路</h3>",
+   "<h3>Roads ahead</h3>"
+  ],
+  [
+   " 这张图按现在的数据算，不跟时间线变。拖动可以转，滚轮缩放，点一个节点只看和它相连的线。",
+   " This map uses the data as of now and does not follow the timeline. Drag to turn, scroll to zoom, click a node to see only its lines."
+  ],
+  [
+   "a+=S.main?`你做得最多、也最扎实的跨系综合是 ${S.main.p.doms.join(' × ')}（${'FEDCBA'[S.main.g]}，${S.main.n} 件作品），所以作品方向是 ${S.main.p.cls}${S.sub?`，第二作品方向是 ${S.sub.p.cls}`:''}。`:'这时候还没有跨两个系的作品，作品方向还定不下来。';",
+   "a+=S.main?`The cross-domain combination you have done most and most solidly is ${S.main.p.doms.join(' × ')} (${'FEDCBA'[S.main.g]}, ${S.main.n} works), so the work direction is ${S.main.p.cls}${S.sub?`, and the second work direction is ${S.sub.p.cls}`:''}. `:'No work spans two domains yet, so the work direction cannot be set. ';"
+  ],
+  [
+   "${C?esc(C.p.cls):'作品方向未定'}${S.sub?`<span> · 第二作品方向 ${esc(S.sub.p.cls)}</span>`:''}",
+   "${C?esc(C.p.cls):'Work direction not set'}${S.sub?`<span> · Second work direction ${esc(S.sub.p.cls)}</span>`:''}"
+  ],
+  [
+   "<h4>为什么是这个作品方向</h4>${C?`<p>作品方向取当时最强的跨系综合：${esc(C.p.doms.join(' × '))}，${C.n} 件作品，跨 ${C.span} 天${C.ext?'，有外部认可':''}，等级 ${'FEDCBA'[C.g]}（上限 ${'FEDCBA'[C.cap]}，质量 ${'FEDCBA'[C.q]}）。</p>`",
+   "<h4>Why this work direction</h4>${C?`<p>The work direction is the strongest cross-domain combination at the time: ${esc(C.p.doms.join(' × '))}, ${C.n} works across ${C.span} days${C.ext?', with outside recognition':''}, level ${'FEDCBA'[C.g]} (cap ${'FEDCBA'[C.cap]}, quality ${'FEDCBA'[C.q]}).</p>`"
+  ],
+  [
+   "${S.sub?`<p>第二作品方向取和第一个不共享系的最强综合：${esc(S.sub.p.doms.join(' × '))}（${'FEDCBA'[S.sub.g]}，${S.sub.n} 件）。</p>`",
+   "${S.sub?`<p>The second work direction is the strongest combination sharing no domain with the first: ${esc(S.sub.p.doms.join(' × '))} (${'FEDCBA'[S.sub.g]}, ${S.sub.n} works).</p>`"
+  ],
+  [
+   "未来不推演这一项：它要靠以后真实的记录来评。",
+   "This item is not projected into the future: it must be scored from real future records."
+  ],
+  [
+   "'系统化冲动'",
+   "'Systematizing urge'"
+  ],
+  [
+   "'一致'",
+   "'Consistent'"
+  ],
+  [
+   "s.verdict.includes('张力')",
+   "s.verdict.includes('tension')"
+  ],
+  [
+   "s.verdict.includes('待定')",
+   "s.verdict.includes('pending')"
+  ],
+  [
+   "${s.axis}是\"${x.ph[2]}\"",
+   "${s.axis}: \"${x.ph[2]}\""
+  ],
+  [
+   "；",
+   "; "
+  ],
+  [
+   "。",
+   ". "
+  ],
+  [
+   "：",
+   ": "
+  ],
+  [
+   "、",
+   ", "
+  ],
+  [
+   "'称号: '+esc(",
+   "'Title: '+esc("
+  ],
+  [
+   "'称号: 还没有'",
+   "'Title: none yet'"
+  ]
+ ],
+ "card.js": [
+  [
+   "// ===== 游戏风格节点卡片 + rabbit hole 分支 =====",
+   "// ===== game-style node cards + rabbit-hole branches ====="
+  ],
+  [
+   "const TYN={'th:ct':'论证','th:q':'提问','th:rf':'元认知','th:rj':'反思判断','th:ps':'系统建构','th:cr':'创造性联结','th:bi':'偏误比例',arg:'论证',read:'读文本',create:'创作',self:'反思',do:'实务',ask:'提问',work:'完成的文章',art2d:'平面作品',art3d:'立体作品'}",
+   "const TYN={'th:ct':'Argument','th:q':'Questioning','th:rf':'Metacognition','th:rj':'Reflective judgment','th:ps':'System building','th:cr':'Creative connection','th:bi':'Bias ratio',arg:'Argument',read:'Reading',create:'Creating',self:'Reflection',do:'Practice',ask:'Question',work:'Finished writing',art2d:'2D work',art3d:'3D work'}"
+  ],
+  [
+   "t=d===0?'和证据一致':d>0?`比证据高 ${d} 级`:`比证据低 ${-d} 级`",
+   "t=d===0?'matches the evidence':d>0?`${d} above the evidence`:`${-d} below the evidence`"
+  ],
+  [
+   "<span>你的自评</span>",
+   "<span>Your self-rating</span>"
+  ],
+  [
+   "<option value=\"\">未评</option>",
+   "<option value=\"\">not rated</option>"
+  ],
+  [
+   "校准：已自评 ${all.length} 项，平均${avg>0?'高估':'低估'} ${Math.abs(avg).toFixed(2)} 级（自评减证据）",
+   "Calibration: ${all.length} self-rated, on average ${avg>0?'over':'under'} by ${Math.abs(avg).toFixed(2)} levels (self minus evidence)"
+  ],
+  [
+   "{F:'未入门',E:'新手',D:'学徒',C:'熟手',B:'精英',A:'大师'}",
+   "{F:'Not started',E:'Novice',D:'Apprentice',C:'Journeyman',B:'Advanced',A:'Master'}"
+  ],
+  [
+   "`（${L.src}）`",
+   "` (${L.src})`"
+  ],
+  [
+   "' · 无证据'",
+   "' · no evidence'"
+  ],
+  [
+   "` · 质量 ${L.nq.est}，${L.nq.n} 条证据`",
+   "` · quality ${L.nq.est}, ${L.nq.n} items`"
+  ],
+  [
+   "<span>兴趣</span>",
+   "<span>Interest</span>"
+  ],
+  [
+   "+' 个月份'",
+   "+' months'"
+  ],
+  [
+   "<span>能力</span>",
+   "<span>Ability</span>"
+  ],
+  [
+   "最近一次证据 ${esc(L.last)}（${gap} 个月前）",
+   "Latest evidence ${esc(L.last)} (${gap} months ago)"
+  ],
+  [
+   "` · 久未使用：不练的技能大约 ${lim===11?'11':'6.5'} 个月退掉一半的进步（2025 年元分析）`",
+   "` · unused for a while: an unpractised skill loses about half its gains in ${lim===11?'11':'6.5'} months (2025 meta-analysis)`"
+  ],
+  [
+   "很想要 · 能力还没跟上",
+   "Wanted a lot · ability has not caught up"
+  ],
+  [
+   "活动 <small>${esc(MONTHS[0]||'')} → ${past?'当时（'+T7+'）':'现在'}${c.p!=null&&!past?' → 未来 12 个月':''}",
+   "Activity <small>${esc(MONTHS[0]||'')} → ${past?'then ('+T7+')':'now'}${c.p!=null&&!past?' → next 12 months':''}"
+  ],
+  [
+   "${c.k==='复发'?'一年内会再回来':'一年内会第一次碰到'}${c.st?' · 现在'+esc(c.st):''}",
+   "${c.k==='复发'?'comes back within a year':'first touched within a year'}${c.st?' · now '+esc(c.st):''}"
+  ],
+  [
+   "任务 <small>实心做过 · 空心想做${past?' · 到 '+T7+' 为止':''}",
+   "Tasks <small>solid: done · hollow: wanted${past?' · up to '+T7:''}"
+  ],
+  [
+   "past?`到 ${T7} 为止的记录`:'最近的记录'",
+   "past?`Records up to ${T7}`:'Latest records'"
+  ],
+  [
+   "<summary>全部 ${ALL.length} 条记录</summary>",
+   "<summary>All ${ALL.length} records</summary>"
+  ],
+  [
+   "${past?'到 '+T7+' 为止':''}还没有记录",
+   "${past?'Up to '+T7+': ':''}no records yet"
+  ],
+  [
+   "评分用到的材料 ${L.ev3n||E.length} 件（盲评分数${(L.ev3n||0)>E.length?'，显示最近 '+E.length+' 件':''}）",
+   "Material used for rating: ${L.ev3n||E.length} (blind scores${(L.ev3n||0)>E.length?', showing the latest '+E.length:''})"
+  ],
+  [
+   "下一步 · ",
+   "Next · "
+  ],
+  [
+   "<summary>原始数据</summary>",
+   "<summary>Raw data</summary>"
+  ],
+  [
+   "{root:'根',box:'领域',mid:'分支',syn:'综合',dir:'方向',id:'我是谁'}",
+   "{root:'Root',box:'Field',mid:'Branch',syn:'Combination',dir:'Direction',id:'Who I am'}"
+  ],
+  [
+   "<span>合适</span>",
+   "<span>Fit</span>"
+  ],
+  [
+   "<span>作品</span>",
+   "<span>Works</span>"
+  ],
+  [
+   "最强的几项 <small>点一下跳过去</small>",
+   "Strongest <small>click to jump</small>"
+  ],
+  [
+   "还没点亮的 <small>${lv.length-lit.length} 项</small>",
+   "Not lit yet <small>${lv.length-lit.length}</small>"
+  ],
+  [
+   "<summary>说明</summary>",
+   "<summary>About</summary>"
+  ],
+  [
+   "// ---- rabbit hole 档案：先全部强调，再单选或多选 ----",
+   "// ---- rabbit-hole archive: highlight all first, then pick one or several ----"
+  ],
+  [
+   ">到 ${TNOW7().slice(0,7)}</small>",
+   ">up to ${TNOW7().slice(0,7)}</small>"
+  ],
+  [
+   "你钻进去过、长出过一串项目的话题。现在全部强调，其他淡掉。点格子选一个；再点别的就叠加，选几个就同时看几个。实心菱形是做过的，空心是想做的。",
+   "Topics you dug into and grew a string of projects from. All are highlighted now and the rest fades. Click a tile to pick one; click others to add them and see several at once. A solid diamond was done, a hollow one was wanted."
+  ],
+  [
+   "data-a=\"all\">全部</button>",
+   "data-a=\"all\">All</button>"
+  ],
+  [
+   ">清空选择</button>",
+   ">Clear</button>"
+  ],
+  [
+   ">关闭 H</button>",
+   ">Close H</button>"
+  ],
+  [
+   "${total(n)} 个项目 · 做过 ${doneN(n)}",
+   "${total(n)} projects · done ${doneN(n)}"
+  ],
+  [
+   "◆ 打开档案 · ${RHN.length} 个 <kbd>",
+   "◆ Open archive · ${RHN.length} <kbd>"
+  ],
+  [
+   "<em>${g==='F'?'未点亮':g+' 级'}</em>",
+   "<em>${g==='F'?'unlit':'level '+g}</em>"
+  ],
+  [
+   "L.e1[0].slice(0,7),'旧证据'",
+   "L.e1[0].slice(0,7),'older evidence'"
+  ],
+  [
+   "${v?' · '+v+' 条':''}",
+   "${v?' · '+v:''}"
+  ],
+  [
+   "(n.side==='L'?'通识树':'我的树')",
+   "(n.side==='L'?'Knowledge tree':'My tree')"
+  ],
+  [
+   "<span>点亮</span>",
+   "<span>Lit</span>"
+  ],
+  [
+   "<em>${n.S.works} 件</em>",
+   "<em>${n.S.works} works</em>"
+  ],
+  [
+   "gq.textContent='已加入（看研究力）'",
+   "gq.textContent='Added (see Research)'"
+  ],
+  [
+   "时还没有做过或问过它的记录",
+   " there was no record of doing or asking about it yet"
+  ],
+  [
+   "为止材料还不够一个等级",
+   " there was not yet enough for a level"
+  ],
+  [
+   "找到的最早证据在 $",
+   "The earliest evidence found is $"
+  ],
+  [
+   "最早的证据是 $",
+   "The earliest evidence is $"
+  ],
+  [
+   "没亮的原因：$",
+   "Why it is unlit: $"
+  ],
+  [
+   "），但到 $",
+   "), but by $"
+  ],
+  [
+   "'身体'",
+   "'Body'"
+  ],
+  [
+   "'艺术'",
+   "'Art'"
+  ],
+  [
+   "'其他技能'",
+   "'Other skills'"
+  ],
+  [
+   "'复发'",
+   "'Comes back'"
+  ],
+  [
+   "'作品'",
+   "'Works'"
+  ],
+  [
+   "<div class=\"gc-tag\"><b>${g}+</b> · 实测 ${I.q}，${why}</div>",
+   "<div class=\"gc-tag\"><b>${g}+</b> · measured ${I.q}, ${why}</div>"
+  ],
+  [
+   "'但只在很短的时间里做过；相隔 45 天以上再做一次，上限就到 C'",
+   "'but it was done only within a short time; do it again at least 45 days later and the cap rises to C'"
+  ],
+  [
+   "'几件作品到了，还缺能连成整体的一批，所以先给 '+g:",
+   "'single works reach it, a body of work that holds together is still missing, so it is given '+g+' for now':"
+  ],
+  [
+   "'但还只问过，没有做过'",
+   "'but so far it has only been asked about, not done'"
+  ],
+  [
+   "，",
+   ", "
+  ],
+  [
+   "（",
+   " ("
+  ],
+  [
+   "）",
+   ")"
+  ]
+ ],
+ "fore.js": [
+  [
+   "做过的话题一年内会不会回来。回测 ${E.reengage.n} 例，AUC ${E.reengage.auc}（0.5 等于瞎猜，1 是全对）。${brT(E.reengage)}百分比 = 历史上排在同样位置的话题，一年内真的回来的比例。",
+   "Whether a topic you have worked on comes back within a year. Back-test: ${E.reengage.n} cases, AUC ${E.reengage.auc} (0.5 is guessing, 1 is perfect). ${brT(E.reengage)}The percentage is how often past topics in the same position really came back within a year."
+  ],
+  [
+   "还没碰过的叶子，一年内会不会第一次出现。回测 ${E.newstart.n} 例，AUC ${E.newstart.auc}。${brT(E.newstart)}最强的依据是同一大领域最近有多活跃、同一属类你碰过几项。",
+   "Whether a leaf you have not touched appears for the first time within a year. Back-test: ${E.newstart.n} cases, AUC ${E.newstart.auc}. ${brT(E.newstart)}The strongest signals are how active the same field has been and how many skills of the same group you have touched. "
+  ],
+  [
+   "<p>${s.mem.map(esc).join('、')}</p>",
+   "<p>${s.mem.map(esc).join(', ')}</p>"
+  ],
+  [
+   "// ===== 固定在现在：未来 12 个月可能性层 =====",
+   "// ===== pinned to now: the next-12-months possibility layer ====="
+  ],
+  [
+   "z.f.kind==='梦想'?'梦想 · 没有数据校准':'远期方向 · 没有数据校准'",
+   "z.f.kind==='梦想'?'dream · not calibrated':'far direction · not calibrated'"
+  ],
+  [
+   "<div class=\"fh\"><b>未来 12 个月</b><span>钉在 ${esc(FD.now||TNOW)}</span></div>",
+   "<div class=\"fh\"><b>Next 12 months</b><span>pinned at ${esc(FD.now||TNOW)}</span></div>"
+  ],
+  [
+   "回测要求记录跨 19 个月以上（6 个月起步，再留 12 个月看结果）。现在还不够，所以不给概率。放进更早的数据后再看。",
+   "The back-test needs records spanning more than 19 months (6 to start, 12 more to see the outcome). There is not enough yet, so no probabilities are given. Add earlier data and look again."
+  ],
+  [
+   "<div class=\"fpath\"><small>最可能的一条</small>",
+   "<div class=\"fpath\"><small>Most likely path</small>"
+  ],
+  [
+   "<small>前两个是一年内最可能同时回来、而且一起出现过的话题；最后一个是远期方向，没有数据校准。</small>",
+   "<small>The first two are the topics most likely to come back together within a year and that have appeared together; the last is a far direction, not calibrated.</small>"
+  ],
+  [
+   "${['复发','开新','组合','远期','隐藏'].map(t=>`<button class=\"${t===TAB?'on':''}\" data-t=\"${t}\">${t}</button>`).join('')}",
+   "${['复发','开新','组合','远期','隐藏'].map(t=>`<button class=\"${t===TAB?'on':''}\" data-t=\"${t}\">${({'复发':'Return','开新':'New','组合':'Pairs','远期':'Far','隐藏':'Hidden'})[t]}</button>`).join('')}"
+  ],
+  [
+   "做过的话题一年内会不会回来。回测 ${E.reengage.n} 例，AUC ${E.reengage.auc}（0.5 等于瞎猜，1 是全对）。百分比 = 历史上排在同样位置的话题，一年内真的回来的比例。",
+   "Will a topic you worked on come back within a year. Back-tested on ${E.reengage.n} cases, AUC ${E.reengage.auc} (0.5 is a coin flip, 1 is perfect). Percentage = the share of topics ranked in the same place in the past that really came back within a year."
+  ],
+  [
+   "['很可能','有可能','可能性低'].forEach(z=>{const a=L.filter(x=>x.z===z);if(a.length)h+=`<div class=\"fz\">${z} · ${a.length}</div>`+a.slice(0,z==='很可能'?40:20)",
+   "['likely','possible','unlikely'].forEach(z=>{const a=L.filter(x=>x.z===z);if(a.length)h+=`<div class=\"fz\">${z} · ${a.length}</div>`+a.slice(0,z==='likely'?40:20)"
+  ],
+  [
+   "还没碰过的叶子，一年内会不会第一次出现。回测 ${E.newstart.n} 例，AUC ${E.newstart.auc}。最强的依据是同一大领域最近有多活跃、同一属类你碰过几项。",
+   "Will an untouched skill appear for the first time within a year. Back-tested on ${E.newstart.n} cases, AUC ${E.newstart.auc}. The strongest signals are how active the same field has been lately and how many skills of the same kind you have touched."
+  ],
+  [
+   "['很可能','有可能','可能性低'].forEach(z=>{const a=L.filter(x=>x.z===z);if(a.length)h+=`<div class=\"fz\">${z} · ${a.length}</div>`+a.slice(0,25)",
+   "['likely','possible','unlikely'].forEach(z=>{const a=L.filter(x=>x.z===z);if(a.length)h+=`<div class=\"fz\">${z} · ${a.length}</div>`+a.slice(0,25)"
+  ],
+  [
+   "两个都可能回来、而且在至少 2 条记录里一起出现过的话题（形态分析 + 交叉一致性：从没一起出现过的组合剪掉，清单式记录不算）。概率按两者独立相乘，偏保守。",
+   "Pairs of topics that may both come back and have appeared together in at least 2 records (morphological analysis with a cross-consistency check: pairs never seen together are cut). Probability is the product of the two, which is conservative."
+  ],
+  [
+   "<small>一起出现 ${c.co} 次</small>",
+   "<small>together ${c.co}×</small>"
+  ],
+  [
+   "超过 12 个月的没有数据能校准，所以不给百分比。粉色是方向，更远的是梦想。和“最可能的一条”连上的是高亮的那个。",
+   "Nothing beyond 12 months can be calibrated, so no percentages. Pink are directions; further out are dreams. The highlighted one is joined to the most likely path."
+  ],
+  [
+   "${f.fit?` · 合适度 ${(+f.fit).toFixed(2)}`:''}",
+   "${f.fit?` · fit ${(+f.fit).toFixed(2)}`:''}"
+  ],
+  [
+   "<small>关键技能：${(f.keys||[]).map(esc).join('、')}</small>",
+   "<small>Key skills: ${(f.keys||[]).map(esc).join(', ')}</small>"
+  ],
+  [
+   "分散型隐藏兴趣：大类在至少 6 个月份出现，但没有一个子话题超过 4 个月份。单看每个都很小，合起来一直在。",
+   "Spread-out hidden interests: a branch that appears in at least 6 months, while no single sub-topic passes 4 months. Each piece is small; together they keep coming back."
+  ],
+  [
+   "${s.m} 个月份 · 最大子话题 ${s.mm} 个月份 · ${esc(s.st)}${hid?' · 分散型隐藏':''}",
+   "${s.m} months · largest sub-topic ${s.mm} months · ${esc(s.st)}${hid?' · spread-out hidden':''}"
+  ],
+  [
+   "${x.k==='复发'?'一年内会不会回来':'一年内会不会第一次出现'}",
+   "${x.k==='复发'?'Back within a year?':'First time within a year?'}"
+  ],
+  [
+   "<span>概率</span>",
+   "<span>Probability</span>"
+  ],
+  [
+   ">要先补：${esc(x.pre)}",
+   ">Needs first: ${esc(x.pre)}"
+  ],
+  [
+   "'<p style=\"color:var(--mute)\">最近的记录：</p>'",
+   "'<p style=\"color:var(--mute)\">Latest records:</p>'"
+  ],
+  [
+   "['会回来的','你做过的话题里，一年内最可能再回来的。青色圈越大越可能。百分比是回测出来的：历史上排在同样位置的话题，一年内真的回来的比例。']",
+   "['Coming back','Topics you worked on that are most likely to return within a year. Bigger cyan rings are more likely. Percentages come from the back-test: the share of topics ranked in the same place that really came back within a year.']"
+  ],
+  [
+   "['第一次出现','还没碰过、但一年内可能第一次出现的（紫色）。依据是同一个大领域最近有多活跃、同一类你碰过几项。']",
+   "['First time','Untouched skills that may appear for the first time within a year (purple). Based on how active the same field has been and how many of the same kind you have touched.']"
+  ],
+  [
+   "['组合','把前两步里两个都可能出现、而且以前在同一条记录里一起出现过的，连成一对。从没一起出现过的组合剪掉。']",
+   "['Pairs','From the first two steps, pairs that may both appear and have shown up in the same record before. Pairs never seen together are cut.']"
+  ],
+  [
+   "['远期方向','一年以后的方向（粉色八面体）。超过 12 个月没有数据能校准，所以不给百分比，只看和你哪些技能相连。']",
+   "['Far directions','Directions beyond a year (pink octahedra). Nothing past 12 months can be calibrated, so there are no percentages, only which of your skills they connect to.']"
+  ],
+  [
+   "['最可能的一条',pa.nodes.length===2?`${nm(pa.nodes[0])} + ${nm(pa.nodes[1])} → ${pa.dir}。金色这条把前四步合起来：取一起回来概率最高的那一对，接到和它们最相配的远期方向。其他全部淡掉。`:'数据还不够，连不出这一条。']",
+   "['Most likely path',pa.nodes.length===2?`${nm(pa.nodes[0])} + ${nm(pa.nodes[1])} → ${pa.dir}. The gold line joins the first four steps: the pair most likely to come back together, linked to the far direction that fits them best. Everything else fades.`:'Not enough data to draw this path yet.']"
+  ],
+  [
+   "<button data-a=\"r\">重播</button>",
+   "<button data-a=\"r\">Replay</button>"
+  ],
+  [
+   "<b>第 ${K+1} 步 · ${esc(CAP[K][0])}</b>",
+   "<b>Step ${K+1} · ${esc(CAP[K][0])}</b>"
+  ],
+  [
+   "bt.textContent='钉在现在';bt.title='钉在今天，同时看未来所有可能性';",
+   "bt.textContent='Pin to now';bt.title='Pin to today and see all possibilities ahead';"
+  ],
+  [
+   "bt.textContent=on?'取消钉住':'钉在现在';",
+   "bt.textContent=on?'Unpin':'Pin to now';"
+  ],
+  [
+   "textContent='现在 + 未来 12 个月的可能性（浅色）'",
+   "textContent='Now + possibilities for the next 12 months (faint)'"
+  ],
+  [
+   "'复发'",
+   "'Comes back'"
+  ],
+  [
+   "'开新'",
+   "'New start'"
+  ],
+  [
+   "'梦想'",
+   "'Dream'"
+  ],
+  [
+   "\"梦想\"",
+   "\"Dream\""
+  ]
+ ],
+ "arch.js": [
+  [
+   "<small>会改变：${esc(x.m)}</small>",
+   "<small>Changes: ${esc(x.m)}</small>"
+  ],
+  [
+   "// ===== 职业链：按时间重算 =====",
+   "// ===== career chain: recomputed over time ====="
+  ],
+  [
+   "<section class=\"card arch\"><h3>职业链</h3><p>到 ${m} 为止记录不到 10 条，推不出来。</p></section>",
+   "<section class=\"card arch\"><h3>Career chain</h3><p>Fewer than 10 records up to ${m}; cannot be inferred.</p></section>"
+  ],
+  [
+   "<small> · 技能：${x[1]}</small>",
+   "<small> · skill: ${x[1]}</small>"
+  ],
+  [
+   "<small>近 6 个月跨 ${s.tb[k]} 个领域</small>",
+   "<small>${s.tb[k]} fields in the last 6 months</small>"
+  ],
+  [
+   "<h3>职业链 <small>${fut?'未来按现在的数据显示，没有预测':'到 '+m+' 为止'}</small></h3>",
+   "<h3>Career chain <small>${fut?'the future shows today\\'s data, no forecast':'up to '+m}</small></h3>"
+  ],
+  [
+   "h+=row('本职',s.core,c,`累计跨 ${s.cb[s.core]} 个领域，是全部记录里覆盖最广的动作`);",
+   "h+=row('Core',s.core,c,`${s.cb[s.core]} fields in total, the widest of all your kinds of records`);"
+  ],
+  [
+   "h+=row('当期主修',s.cur,u,s.cur===s.core?'这段时间也是它最突出':`这 6 个月最突出的是它，本职排在后面`);",
+   "h+=row('Current focus',s.cur,u,s.cur===s.core?'also the most prominent in this period':`the most prominent in these 6 months; the core comes after it`);"
+  ],
+  [
+   "h+=row('副技能',s.sub,b,`累计跨 ${s.cb[s.sub]} 个领域`);",
+   "h+=row('Second',s.sub,b,`${s.cb[s.sub]} fields in total`);"
+  ],
+  [
+   "st.push('读得少')",
+   "st.push('reads little')"
+  ],
+  [
+   "st.push('靠 AI 展开')",
+   "st.push('leans on AI')"
+  ],
+  [
+   "<p>当前负面状态：<b style=\"color:${st.length?'#ff9f9f':'#9fe3b0'}\">${st.length?st.join('、'):'无'}</b></p>",
+   "<p>Current negative states: <b style=\"color:${st.length?'#ff9f9f':'#9fe3b0'}\">${st.length?st.join(', '):'none'}</b></p>"
+  ],
+  [
+   "<summary>回测：这个职业链靠不靠得住</summary>",
+   "<summary>Back-test: how reliable is this chain</summary>"
+  ],
+  [
+   "<h3>下一步 <small>按 ${TNOW.slice(0,7)} 的状态给出；每一步旁边写着它会改变页面上的哪个数字</small></h3>",
+   "<h3>Next steps <small>from the state at ${TNOW.slice(0,7)}; each step says which number on the page it changes</small></h3>"
+  ],
+  [
+   "<small>会改变：${x.m}</small>",
+   "<small>Changes: ${x.m}</small>"
+  ],
+  [
+   "'<span>职业链：记录太少</span>'",
+   "'<span>Career chain: too few records</span>'"
+  ],
+  [
+   "<span class=\"hk\">本职</span>",
+   "<span class=\"hk\">Core</span>"
+  ],
+  [
+   "<span class=\"hk\">当期</span>",
+   "<span class=\"hk\">Now</span>"
+  ],
+  [
+   "<span class=\"hk\">负面状态</span>",
+   "<span class=\"hk\">Negative</span>"
+  ],
+  [
+   "${st.length?st.join('、'):'无'}</b><span class=\"hk\">下一步</span>",
+   "${st.length?st.join(', '):'none'}</b><span class=\"hk\">Next</span>"
+  ],
+  [
+   "${left} 项未完成 →</b>",
+   "${left} open →</b>"
+  ],
+  [
+   "作品方向（按跨领域作品组合算，和上面的职业链不同）",
+   "Work direction (from field crossings in your work, not the same as the career chain)"
+  ],
+  [
+   "靠 AI 展开",
+   "Leans on AI to expand"
+  ],
+  [
+   "，之后排第 $",
+   ", ranked $"
+  ],
+  [
+   "负面状态",
+   "Negative states"
+  ],
+  [
+   " 选 ${x.pred}",
+   " picked ${x.pred}"
+  ],
+  [
+   " 条`).join(",
+   " records`).join("
+  ],
+  [
+   "，",
+   ", "
+  ],
+  [
+   "；",
+   "; "
+  ],
+  [
+   "。",
+   ". "
+  ],
+  [
+   "到 20% 记为Negative states\"Leans on AI to expand\"",
+   "20% or more counts as the negative state \"Leans on AI to expand\""
+  ],
+  [
+   "低于 15% 记为Negative states\"读得少\". ",
+   "Below 15% counts as the negative state \"Reads little\". "
+  ]
+ ],
+ "grow.js": [
+  [
+   "// ===== 成长路径、水平对照、思想评、推荐书 =====",
+   "// ===== growth path, level comparison ====="
+  ],
+  [
+   "<span>${g} 级水平</span><p>${esc(th[1].replace(/^盲评：/,''))}</p>",
+   "<span>level ${g}</span><p>${esc(th[1])}</p>"
+  ],
+  [
+   "<div class=\"gc-sec\">推荐读</div>",
+   "<div class=\"gc-sec\">Suggested reading</div>"
+  ],
+  [
+   "<p>这时还没有记录。</p>",
+   "<p>No records yet at that time.</p>"
+  ],
+  [
+   "${g.gap?'':'最接近：'}",
+   "${g.gap?'':'Closest: '}"
+  ],
+  [
+   "<h3>水平对照 <small>VALUE 量表，满分 4</small></h3>",
+   "<h3>Level comparison <small>VALUE rubrics, out of 4</small></h3>"
+  ],
+  [
+   "两条参考线来自大学的实测：低年级作业多数是 2 分（Toledo 大学 VALUE Institute），临近毕业平均约 2.3 到 2.4（马萨诸塞州公立四年制院校 2017、2019 年）。那些分数是受过训练的大学老师给的，这里是 AI 给的，两者没有做过对照，所以只能粗看高还是低，不能说",
+   "The two reference lines come from measured college work: most early-college work scores 2 (University of Toledo VALUE Institute); near graduation the average is about 2.3 to 2.4 (Massachusetts public four-year institutions, 2017 and 2019). Those scores were given by trained college faculty; these are given by AI, and the two were never calibrated against each other, so they only show roughly higher or lower and cannot say "
+  ],
+  [
+   "。量表分数是等级，不能换算成百分位。",
+   ". Rubric scores are ordinal and cannot be turned into percentiles."
+  ],
+  [
+   "（单个评分者，不是盲评，不计入）",
+   " (single rater, not blind, not counted)"
+  ],
+  [
+   "大学临近毕业平均 ≈2.35",
+   "College near graduation average ≈2.35"
+  ],
+  [
+   "大学低年级作业常见 ≈2",
+   "Early college work typically ≈2"
+  ],
+  [
+   "已经到某个年级的水平",
+   "you have reached a certain year’s level"
+  ],
+  [
+   "VALUE 批判性思维量表 · $",
+   "VALUE critical thinking rubric · $"
+  ],
+  [
+   "我评的，不是盲评，可信度最低",
+   "Rated by me, not blind, least reliable"
+  ],
+  [
+   "为止盲评最高的是《$",
+   " the highest blind rating is $"
+  ],
+  [
+   "两人盲评",
+   "two-rater blind rating"
+  ],
+  [
+   "成长路径",
+   "Growth path"
+  ],
+  [
+   "${best?`到 ${m}  the highest blind rating is ${esc(best.n)}》${best.s} 分。`",
+   "${best?`Up to ${m}, the highest blind rating is ${esc(best.n)}, ${best.s}.`"
+  ],
+  [
+   "<div class=\"gc-sec\">思想评 <small>",
+   "<div class=\"gc-sec\">Thought rating <small>"
+  ],
+  [
+   "th[1].startsWith('盲评')",
+   "/^(盲评|Blind)/.test(th[1])"
+  ],
+  [
+   "；",
+   "; "
+  ],
+  [
+   "/^(盲评|Blind)/.test(th[1])",
+   "/^(\\u76f2\\u8bc4|Blind)/.test(th[1])"
+  ],
+  [
+   "<small>到 ${m} 为止; ",
+   "<small>up to ${m}; "
+  ]
+ ],
+ "grades.js": [
+  [
+   "// ===== 成绩轴 =====",
+   "// ===== grade axis ====="
+  ],
+  [
+   "const k=r.sub==='艺术'?'艺术能力':r.sub;",
+   "const k=r.sub;"
+  ],
+  [
+   "src:'能力估计',n:r.n",
+   "src:r.src,n:r.n"
+  ],
+  [
+   "<h2>成绩轴</h2>",
+   "<h2>Grade axis</h2>"
+  ],
+  [
+   "<span class=\"lab\">视图</span>",
+   "<span class=\"lab\">View</span>"
+  ],
+  [
+   "id=\"gAvg\">叠加平均线</button>",
+   "id=\"gAvg\">Average line</button>"
+  ],
+  [
+   "id=\"gSm\">平滑连线</button>",
+   "id=\"gSm\">Smooth lines</button>"
+  ],
+  [
+   "margin-left:8px\">时间</span>",
+   "margin-left:8px\">Time</span>"
+  ],
+  [
+   "id=\"gPlay\">▶ 播放</button>",
+   "id=\"gPlay\">▶ Play</button>"
+  ],
+  [
+   "<span class=\"lab\">来源</span>",
+   "<span class=\"lab\">Source</span>"
+  ],
+  [
+   "<span class=\"lab\">学科</span>",
+   "<span class=\"lab\">Subject</span>"
+  ],
+  [
+   "id=\"gAll\">全选</button>",
+   "id=\"gAll\">All</button>"
+  ],
+  [
+   "id=\"gNone\">清空</button>",
+   "id=\"gNone\">None</button>"
+  ],
+  [
+   "${s.kind==='abil'?'·能力':''}",
+   "${s.kind==='abil'?' · ability':''}"
+  ],
+  [
+   "textContent='❚❚ 暂停'",
+   "textContent='❚❚ Pause'"
+  ],
+  [
+   "textContent='▶ 播放'",
+   "textContent='▶ Play'"
+  ],
+  [
+   "[['school','学校成绩（%）',",
+   "[['school','School grades (%)',"
+  ],
+  [
+   "['abil','能力估计（VALUE 1 到 4）',",
+   "['abil','Ability estimate (VALUE 1 to 4)',"
+  ],
+  [
+   "'大学生常见区间：低年级≈2，临近毕业平均≈2.3 到 2.4'",
+   "'typical range: early undergraduate ≈2, near graduation ≈2.3 to 2.4'"
+  ],
+  [
+   "${fmt(r.a.d)}：${kd==='abil'?r.a.v.toFixed(2):r.a.v.toFixed(0)} → ${fmt(r.b.d)}：",
+   "${fmt(r.a.d)}: ${kd==='abil'?r.a.v.toFixed(2):r.a.v.toFixed(0)} → ${fmt(r.b.d)}: "
+  ],
+  [
+   "['学校成绩平均',avgS!=null?avgS.toFixed(0)+'%':'–',`${sch.length} 门在 ${fmt(t)} 有记录`],['能力估计平均',avgA!=null?avgA.toFixed(2)+' / 4':'–',`${ab.length} 个领域`],['学校成绩最高',",
+   "['School average',avgS!=null?avgS.toFixed(0)+'%':'–',`${sch.length} subjects with records at ${fmt(t)}`],['Ability average',avgA!=null?avgA.toFixed(2)+' / 4':'–',`${ab.length} areas`],['Highest school grade',"
+  ],
+  [
+   "['学校成绩最低',",
+   "['Lowest school grade',"
+  ],
+  [
+   "['能力最高',",
+   "['Highest ability',"
+  ],
+  [
+   "['能力最低',",
+   "['Lowest ability',"
+  ],
+  [
+   "({2.5:'D 起',3.5:'C 起',4.5:'B 起'})[v]",
+   "({2.5:'D from',3.5:'C from',4.5:'B from'})[v]"
+  ],
+  [
+   "AP ${p.v}，不计入：${p.why}",
+   "AP ${p.v}, not counted: ${p.why}"
+  ],
+  [
+   "AP ${p.v}，成品，计入",
+   "AP ${p.v}, finished, counted"
+  ],
+  [
+   "text('估计 '+last[1].toFixed(2))",
+   "text('estimate '+last[1].toFixed(2))"
+  ],
+  [
+   "`${fmt(aFirst.d).slice(0,4)} 年 ${aFirst.v.toFixed(2)}",
+   "`${fmt(aFirst.d).slice(0,4)}: ${aFirst.v.toFixed(2)}"
+  ],
+  [
+   "k.replace('·能力','')",
+   "k.replace(' · ability','')"
+  ],
+  [
+   "<button data-m=\"ov\" class=\"on\">总览</button><button data-m=\"line\">细节</button>",
+   "<button data-m=\"ov\" class=\"on\">Overview</button><button data-m=\"line\">Detail</button>"
+  ],
+  [
+   "${letterOf(x)}：${LDEF[letterOf(x)]}",
+   "${letterOf(x)}: ${LDEF[letterOf(x)]}"
+  ],
+  [
+   "AAC&U VALUE 量表，1 到 4 分，左边写着每一分是什么意思。这把尺子对所有时间、所有领域都一样，所以线往上走就是真的进步。浅色带是大学的参考：低年级作业多数是 2 分（Toledo 大学 VALUE Institute），临近毕业平均约 2.35（马萨诸塞州公立四年制院校 2017、2019 年）。那些是大学老师给的分，这里是 AI 给的，两者没有对照过，所以只能粗看高还是低。只用认真写、自己写的原文；随口一句、残句、情绪发泄不计入。",
+   "AAC&U VALUE rubrics, 1 to 4, with what each score means on the left. This ruler is the same for every time and field, so a line going up is real progress. The light band is the college reference: most early-college work scores 2 (University of Toledo VALUE Institute); near graduation the average is about 2.35 (Massachusetts public four-year institutions, 2017 and 2019). Those were faculty scores; these are AI scores, never calibrated against each other, so they only show roughly higher or lower. Only careful writing of your own counts; passing remarks, fragments and venting do not."
+  ],
+  [
+   "AAC&U VALUE 量表 1 到 4。2 = 能做但有缺口，3 = 基本完整、有依据",
+   "AAC&U VALUE rubrics 1 to 4. 2 = can do it with gaps, 3 = mostly complete and supported"
+  ],
+  [
+   "学校成绩：每门课相对它自己的标准打分，所以看颜色（等级），不看百分比的高低",
+   "School grades: each course is graded against its own standard, so read the colour (grade), not the percentage"
+  ],
+  [
+   "大学参考区间：低年级作业常见 2 分，临近毕业平均 2.35（教师评分）",
+   "College reference band: early work often 2, near-graduation average 2.35 (faculty scores)"
+  ],
+  [
+   "能力估计：同一把尺子（AAC&U VALUE 量表），可以前后比",
+   "Ability estimate: the same ruler (AAC&U VALUE rubrics), comparable over time"
+  ],
+  [
+   "大学低年级 2 ～ 临近毕业 2.35（老师评分，只能粗比）",
+   "Early college 2 to near graduation 2.35 (faculty scores, rough comparison only)"
+  ],
+  [
+   "学校成绩：同一课程级别里，第一次到最近一次（百分点）",
+   "School grades: within the same course level, first to latest (percentage points)"
+  ],
+  [
+   "能力估计：第一次到最近一次（VALUE 分）",
+   "Ability estimate: first to latest (VALUE score)"
+  ],
+  [
+   "；浅色带是大学参考（2 到 2.35）",
+   "; the light band is the college reference (2 to 2.35)"
+  ],
+  [
+   "这个时间点之前没有学校成绩。",
+   "No school grades before this point."
+  ],
+  [
+   "能力估计：几个领域的平均",
+   "Ability estimate: average of several fields"
+  ],
+  [
+   "大学毕业时期望的最好水平",
+   "The best level expected at college graduation"
+  ],
+  [
+   "刚开始，只做到最基本的",
+   "Just starting; only the basics"
+  ],
+  [
+   "学校成绩：平均等级",
+   "School grades: average grade"
+  ],
+  [
+   "能做，但有明显缺口",
+   "Can do it, with clear gaps"
+  ],
+  [
+   "上面：能力估计。",
+   "Top: ability estimates. "
+  ],
+  [
+   "下面：学校成绩。",
+   "Bottom: school grades. "
+  ],
+  [
+   "基本完整、有依据",
+   "Mostly complete and supported"
+  ],
+  [
+   "→ 现在 $",
+   "→ now $"
+  ],
+  [
+   "2 里程碑",
+   "2 Milestone"
+  ],
+  [
+   "3 里程碑",
+   "3 Milestone"
+  ],
+  [
+   "学科对比",
+   "Compare subjects"
+  ],
+  [
+   "成长幅度",
+   "Growth"
+  ],
+  [
+   "1 基准",
+   "1 Benchmark"
+  ],
+  [
+   "4 顶点",
+   "4 Capstone"
+  ],
+  [
+   "LDEF[L].split('（')[0]",
+   "LDEF[L].split(' (')[0]"
+  ],
+  [
+   "，",
+   ", "
+  ],
+  [
+   "；",
+   "; "
+  ],
+  [
+   "。",
+   ". "
+  ],
+  [
+   "点学科可开关, 双击只看这一门. ",
+   "Click a subject to toggle it; double-click to show only that one. "
+  ]
+ ],
+ "plan.js": [
+  [
+   "这一段的目标（按 ${PST.done}% 完成度）",
+   "Targets for this period (at ${PST.done}% done)"
+  ],
+  [
+   "做完、评过才算",
+   "counts once done and rated"
+  ],
+  [
+   "这一段没有新的目标。",
+   "No new targets in this period."
+  ],
+  [
+   "PST.done/100)} 时</b><small>${n} 个目标 · 每周 ${x.used.toFixed(0)}/${x.H.toFixed(0)} 时",
+   "PST.done/100)} h</b><small>${n} targets · ${x.used.toFixed(0)}/${x.H.toFixed(0)} h a week"
+  ],
+  [
+   "// ================= 规划：按目标推演（拉杆分配） =================",
+   "// ================= plan: project by goals (slider allocation) ================="
+  ],
+  [
+   "// automatic allocation for one period: 保底 first by weight, then best value per hour (diminishing returns)",
+   "// automatic allocation for one period: the minimum tier first by weight, then best value per hour (diminishing returns)"
+  ],
+  [
+   "  // 漂移：一条线练得越多，它那一系里越多相关技能往 C 爬（串行、递减、封顶 C）",
+   "  // drift: the more a line is practised, the more related skills in its field creep toward C (serial, diminishing, capped at C)"
+  ],
+  [
+   "const TN=['保底','目标','理想'];",
+   "const TN=['Minimum','Target','Ideal'];"
+  ],
+  [
+   "<h3>规划：接下来一年怎么走</h3>",
+   "<h3>Plan: the next year</h3>"
+  ],
+  [
+   "<small>${p.from.slice(5)} 到 ${p.to.slice(5)}</small>",
+   "<small>${p.from.slice(5)} to ${p.to.slice(5)}</small>"
+  ],
+  [
+   "<span>${esc(P.n)}：每天最多学习</span>",
+   "<span>${esc(P.n)}: most study per day</span>"
+  ],
+  [
+   "<b id=\"pDayV\">${PST.day[pid]} 小时</b><span class=\"pn2\">= 每周 ${H.toFixed(1)} 小时，约 ${P.weeks} 周。",
+   "<b id=\"pDayV\">${PST.day[pid]} h</b><span class=\"pn2\">= ${H.toFixed(1)} hours a week, about ${P.weeks} weeks. "
+  ],
+  [
+   "title=\"${esc(l.n)} ${A[l.id].toFixed(1)} 时\"",
+   "title=\"${esc(l.n)} ${A[l.id].toFixed(1)} h\""
+  ],
+  [
+   "<span>已分配 <b>${used.toFixed(1)}</b> / ${H.toFixed(1)} 小时每周 · 剩 <b>",
+   "<span>Allocated <b>${used.toFixed(1)}</b> / ${H.toFixed(1)} hours a week · left <b>"
+  ],
+  [
+   "id=\"pAuto\">自动分配这一段</button>",
+   "id=\"pAuto\">Auto-allocate this period</button>"
+  ],
+  [
+   "id=\"pAutoAll\">每一段都自动分配</button>",
+   "id=\"pAutoAll\">Auto-allocate every period</button>"
+  ],
+  [
+   "id=\"pClear\">清空</button>",
+   "id=\"pClear\">Clear</button>"
+  ],
+  [
+   "<span class=\"ltag\">隐性兴趣</span>",
+   "<span class=\"ltag\">hidden interest</span>"
+  ],
+  [
+   "(v>0?'不够保底':'没分配')",
+   "(v>0?'below minimum':'not allocated')"
+  ],
+  [
+   "textContent=pd.value+' 小时'",
+   "textContent=pd.value+' h'"
+  ],
+  [
+   "+' 时/周';if(i&&l.id!==id)",
+   "+' h/wk';if(i&&l.id!==id)"
+  ],
+  [
+   ".replace(/\\.?0+$/,'')} 时/周</b>",
+   ".replace(/\\.?0+$/,'')} h/wk</b>"
+  ],
+  [
+   "` 推出来的依据：${esc(lat.n)}在你的证据里出现了 ${lat.rows} 次、跨 ${lat.months} 个月，但你从来没直接说过想学。`",
+   "` Basis: ${esc(lat.n)} appears ${lat.rows} times over ${lat.months} months in your evidence, but you never said you want to learn it.`"
+  ],
+  [
+   "<h4>这一段推演出来的升级（按 ${PST.done}% 完成度）</h4>",
+   "<h4>Projected level-ups in this period (at ${PST.done}% completion)</h4>"
+  ],
+  [
+   "x.nm.replace('SYN:','综合 ')",
+   "x.nm.replace('SYN:','combination ')"
+  ],
+  [
+   "'<small>需要外部认可</small>'",
+   "'<small>needs outside recognition</small>'"
+  ],
+  [
+   "'<p class=\"pn\">这一段没有新的升级。</p>'",
+   "'<p class=\"pn\">No new level-ups in this period.</p>'"
+  ],
+  [
+   "<h4>一年的走向</h4>",
+   "<h4>The year ahead</h4>"
+  ],
+  [
+   "<small>${n} 次升级 · 用 ${x.used.toFixed(0)}/${x.H.toFixed(0)} 时</small>",
+   "<small>${n} level-ups · ${x.used.toFixed(0)}/${x.H.toFixed(0)} h used</small>"
+  ],
+  [
+   "<span>预计完成度</span>",
+   "<span>Expected completion</span>"
+  ],
+  [
+   "id=\"pGo\">在树上看这个未来 →</button>",
+   "id=\"pGo\">See this future on the tree →</button>"
+  ],
+  [
+   "<summary>方法和依据</summary>",
+   "<summary>Method and basis</summary>"
+  ],
+  [
+   "拉杆规则：所有线加起来不能超过这一段每周的总时间。把一条线往上拉、超过剩余时间时，其他线会按比例自动减少；MAX 会把这条线加到它最高一档需要的时间，或者用光剩下的时间。",
+   "Slider rule: all lines together cannot exceed the period's weekly time. Raising one line past the time left shrinks the others in proportion; MAX raises a line to its top tier or uses up the remaining time."
+  ],
+  [
+   "tlMode.textContent='未来：按规划'",
+   "tlMode.textContent='Future: by plan'"
+  ]
+ ],
+ "anim.js": [
+  [
+   "// ===== 生长与融合动画（Heer & Robertson 2007：分阶段、对象恒定、够长就好） =====",
+   "// ===== growth and merge animation (Heer & Robertson 2007: staged, object constancy, long enough) ====="
+  ],
+  [
+   "// ---- 1. 通识树从一个点长出来（自上而下，按层分阶段） ----",
+   "// ---- 1. the knowledge tree grows from one point (top down, staged by level) ----"
+  ],
+  [
+   "// ---- 2. 我的树：最亮的点被拉出来，再逐层融合（自下而上） ----",
+   "// ---- 2. my tree: the brightest points are pulled out, then merged level by level (bottom up) ----"
+  ],
+  [
+   "// ---- 3. 时间轴：新点亮的从父节点长出来，升级的闪一圈 ----",
+   "// ---- 3. timeline: newly lit nodes grow out of their parent, level-ups flash a ring ----"
+  ],
+  [
+   "// ---- 视图切换 ----",
+   "// ---- view switching ----"
+  ],
+  [
+   "'▶ 重播生长<small>",
+   "'▶ Replay growth <small>"
+  ],
+  [
+   "'<span>动画速度</span>'+[['慢',2.6],['中',1.7],['快',1]]",
+   "'<span>Animation speed</span>'+[['Slow',2.6],['Medium',1.7],['Fast',1]]"
+  ],
+  [
+   "' · 按规划推演':' · 按趋势推测'",
+   "' · projected by plan':' · projected by trend'"
+  ],
+  [
+   "x.title='收起'",
+   "x.title='Collapse'"
+  ],
+  [
+   "'side','l','面板'",
+   "'side','l','Panel'"
+  ],
+  [
+   "'leg','r','等级说明'",
+   "'leg','r','Legend'"
+  ],
+  [
+   "'keys','b','快捷键'",
+   "'keys','b','Shortcuts'"
+  ]
+ ],
+ "region.js": [
+  [
+   "// ===== 区域体积：每个领域一层半透明外壳 + 按强弱发光（Bubble Sets / 脑区图谱式） =====",
+   "// ===== regions: a translucent shell per field that glows by strength (Bubble Sets / brain-atlas style) ====="
+  ],
+  [
+   "<small>最强：${",
+   "<small>Strongest: ${"
+  ],
+  [
+   "'<small>还是空的</small>'",
+   "'<small>still empty</small>'"
+  ],
+  [
+   "`空白区 · ${r.lv.length-lit.length} 个未点亮`",
+   "`Empty · ${r.lv.length-lit.length} unlit`"
+  ],
+  [
+   "'<span>领域区域<kbd>",
+   "'<span>Field regions<kbd>"
+  ]
+ ],
+ "research.js": [
+  [
+   "const UNIT={sleep:' 时',ex:' 分',en:' / 10',focus:' 时'}",
+   "const UNIT={sleep:' h',ex:' min',en:' / 10',focus:' h'}"
+  ],
+  [
+   "<h2 style=\"font-size:30px;margin:0 0 4px\">研究力</h2>",
+   "<h2 style=\"font-size:30px;margin:0 0 4px\">Research</h2>"
+  ],
+  [
+   "参考《Rise of Nations》：科技靠\"知识\"资源推进，图书馆和学者越多，研究越快。这里的资源是你的一天：专注时间是产量，睡眠、运动、能量、环境是加成。",
+   "Borrowed from Rise of Nations: technology advances on a \"knowledge\" resource, and more libraries and scholars mean faster research. Here the resource is your day: focused time is the output; sleep, exercise, energy and environment are multipliers."
+  ],
+  [
+   "margin:8px 0 10px\">今天</h3>",
+   "margin:8px 0 10px\">Today</h3>"
+  ],
+  [
+   "<span>研究点 / 天（按今天的输入）</span>",
+   "<span>research points / day (from today's inputs)</span>"
+  ],
+  [
+   "bar('专注时间',IN.focus,8,'#f6ae35',IN.focus+' 小时')",
+   "bar('Focus time',IN.focus,8,'#f6ae35',IN.focus+' h')"
+  ],
+  [
+   "bar('睡眠加成'",
+   "bar('Sleep'"
+  ],
+  [
+   "bar('运动加成'",
+   "bar('Exercise'"
+  ],
+  [
+   "bar('能量加成'",
+   "bar('Energy'"
+  ],
+  [
+   "bar('环境加成'",
+   "bar('Environment'"
+  ],
+  [
+   "算法：专注小时 × 10 × 睡眠 × 运动 × 能量 × 环境。全部写在下面\"依据\"里，可以改。",
+   "Formula: focus hours × 10 × sleep × exercise × energy × environment. All of it is in \"Basis\" below and can be changed."
+  ],
+  [
+   "margin:16px 0 4px\">今天的一天</h3>",
+   "margin:16px 0 4px\">Today as a day</h3>"
+  ],
+  [
+   "'#34477a','睡眠'",
+   "'#34477a','sleep'"
+  ],
+  [
+   "'#f6ae35','专注'",
+   "'#f6ae35','focus'"
+  ],
+  [
+   "'#c3d3f0','运动'",
+   "'#c3d3f0','exercise'"
+  ],
+  [
+   "深蓝睡眠（${IN.bed} 睡，约 ${String(Math.floor(wake)).padStart(2,'0')}:${String(Math.round(wake%1*60)).padStart(2,'0')} 起），金色专注，浅蓝运动。位置是示意，时长是真的。",
+   "Dark blue is sleep (to bed ${IN.bed}, up about ${String(Math.floor(wake)).padStart(2,'0')}:${String(Math.round(wake%1*60)).padStart(2,'0')}), gold is focus, light blue is exercise. Positions are illustrative; durations are real."
+  ],
+  [
+   "margin:0 0 6px\">输入今天</h3>",
+   "margin:0 0 6px\">Enter today</h3>"
+  ],
+  [
+   "<span>睡眠</span><input type=\"range\" min=\"3\"",
+   "<span>Sleep</span><input type=\"range\" min=\"3\""
+  ],
+  [
+   "<b>${IN.sleep} 时</b>",
+   "<b>${IN.sleep} h</b>"
+  ],
+  [
+   "<span>入睡时间</span>",
+   "<span>Bedtime</span>"
+  ],
+  [
+   "<span>运动</span><input type=\"range\" min=\"0\" max=\"120\"",
+   "<span>Exercise</span><input type=\"range\" min=\"0\" max=\"120\""
+  ],
+  [
+   "<b>${IN.ex} 分</b>",
+   "<b>${IN.ex} min</b>"
+  ],
+  [
+   "<span>能量 / 动力</span>",
+   "<span>Energy / drive</span>"
+  ],
+  [
+   "<span>专注时间</span><input",
+   "<span>Focus time</span><input"
+  ],
+  [
+   "<b>${IN.focus} 时</b>",
+   "<b>${IN.focus} h</b>"
+  ],
+  [
+   ">记录今天 +${c.p}</button>",
+   ">Log today +${c.p}</button>"
+  ],
+  [
+   ">累计 ${total} 点 · ${LOG.length} 天</span>",
+   ">Total ${total} points · ${LOG.length} days</span>"
+  ],
+  [
+   "color:var(--mute)\">还没有记录</span>",
+   "color:var(--mute)\">no records yet</span>"
+  ],
+  [
+   "margin:0 0 4px\">研究队列</h3>",
+   "margin:0 0 4px\">Research queue</h3>"
+  ],
+  [
+   "在 3D 树里点一个未点亮或低等级的细项，按\"加入研究队列\"。研究点累计到下一级的门槛就算这一轮完成。这只记录投入，<b>不改技能树的等级</b>，等级只看证据。",
+   "In the 3D tree, click an unlit or low skill and press \"Add to research queue\". A round is done when research points reach the next level's threshold. This only records effort; it <b>does not change levels</b>, which come only from evidence."
+  ],
+  [
+   "margin-left:8px\">移除</button>",
+   "margin-left:8px\">remove</button>"
+  ],
+  [
+   "color:var(--mute)\">队列是空的。</p>",
+   "color:var(--mute)\">The queue is empty.</p>"
+  ],
+  [
+   "<summary>依据和可以调的地方</summary>",
+   "<summary>Basis and what you can adjust</summary>"
+  ],
+  [
+   "记录只存在这个浏览器里，换设备或清缓存会没有。",
+   "Records live only in this browser; another device or clearing the cache loses them."
+  ],
+  [
+   "，",
+   ", "
+  ],
+  [
+   "；",
+   "; "
+  ],
+  [
+   "。",
+   ". "
+  ],
+  [
+   "（",
+   " ("
+  ],
+  [
+   "）",
+   ")"
+  ],
+  [
+   "：",
+   ": "
+  ],
+  [
+   "Bulletin 的元分析), ",
+   "Bulletin, a meta-analysis), "
+  ],
+  [
+   "<p>运动: 当天中等强度运动到 40 分钟, 最多 +10%. 方向来自运动改善执行功能的综述 (Hillman, Erickson &amp; Kramer, 2008, Nature Reviews Neuroscience), ",
+   "<p>Exercise: up to 40 minutes of moderate exercise that day, at most +10%. The direction comes from a review of exercise improving executive function (Hillman, Erickson &amp; Kramer, 2008, Nature Reviews Neuroscience). "
+  ],
+  [
+   "<p>能量: 1 到 10 分线性对应 ×0.66 到 ×1.2, 是自评. ",
+   "<p>Energy: 1 to 10 maps linearly to ×0.66 to ×1.2, self-rated. "
+  ],
+  [
+   "<p>睡眠: 低于 7 小时每少 1 小时减 12%, 最低 ×0.5; 这是一个简化. 方向来自睡眠剥夺损害注意力和工作记忆的研究 (Lim &amp; Dinges, 2010, Psychological ",
+   "<p>Sleep: below 7 hours, minus 12% for each hour short, minimum ×0.5; a simplification. The direction comes from research on sleep loss harming attention and working memory (Lim &amp; Dinges, 2010, Psychological "
+  ]
+ ]
+}

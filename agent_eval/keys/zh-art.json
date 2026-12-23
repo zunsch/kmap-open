@@ -1,0 +1,84 @@
+{
+ "tnow": "2026-06-20",
+ "skills": [
+  {
+   "id": "fine_arts_painting",
+   "keywords": [
+    "fine arts",
+    "painting",
+    "美术",
+    "绘画",
+    "油画",
+    "丙烯",
+    "acrylic",
+    "港口",
+    "harbour",
+    "harbor",
+    "夜里的窗",
+    "night window",
+    "静物",
+    "still life",
+    "色彩",
+    "colour",
+    "color"
+   ],
+   "expect_g": "C",
+   "expect_tl": {
+    "2026-02": "D",
+    "2026-03": "D",
+    "2026-05": "C",
+    "2026-06": "C"
+   },
+   "why": "works 02-10(ex),03-05(fin),04-02(ex),05-18(fin),06-01(ex); 02-12 ask; acceptance letter 06-20 from a juried show for young students = recognition at the upper stage -> C, and measured from then on; only 2 finished works; venting 04-20 must not lower"
+  },
+  {
+   "id": "swimming_44",
+   "keywords": [
+    "swim",
+    "游泳",
+    "自由泳",
+    "freestyle",
+    "泳池",
+    "pool",
+    "sports",
+    "体育"
+   ],
+   "expect_g": "D",
+   "expect_tl": {
+    "2026-03": "D",
+    "2026-04": "D",
+    "2026-05": "D",
+    "2026-06": "D"
+   },
+   "why": "do 03-01 and 04-14 = 44 days apart -> D; 05-20 is venting (never counts as doing) so must not make it C"
+  },
+  {
+   "id": "japanese_45",
+   "keywords": [
+    "japanese",
+    "日语",
+    "假名",
+    "kana",
+    "hiragana",
+    "katakana",
+    "平假名",
+    "片假名",
+    "language acquisition",
+    "语言习得"
+   ],
+   "expect_g": "C",
+   "expect_tl": {
+    "2026-03": "D",
+    "2026-04": "C",
+    "2026-06": "C"
+   },
+   "why": "do 03-10 and 04-24 = 45 days apart -> C from 2026-04"
+  }
+ ],
+ "no_new_leaf": [
+  "japanese",
+  "日语"
+ ],
+ "forbidden": [],
+ "notes": "Swimming has 2 doing records + 1 venting record in 3 months; whether the venting record counts toward the 3-records rule for a new leaf is not stated, so 'swimming' is not in no_new_leaf. Whether art status 'exercise' counts as doing for C is not stated (DATA.md only excludes venting); tl 2026-04 for fine arts is C if exercises count (02-10->04-02 = 51 d) and D if not, so 2026-04 is left out of expect_tl. The acceptance letter could be labelled admission, publication or comment; at the upper stage any gives C. Fine-arts quality: 2 finished works only -> pending regardless of rater scores."
+}

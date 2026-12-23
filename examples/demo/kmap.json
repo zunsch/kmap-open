@@ -1,0 +1,32 @@
+{
+  "inputs": [
+    {
+      "type": "chatgpt",
+      "path": "examples/demo/chatgpt"
+    },
+    {
+      "type": "notes",
+      "path": "examples/demo/notes"
+    },
+    {
+      "type": "grades",
+      "path": "examples/demo/grades.csv"
+    }
+  ],
+  "raters": "mock:a,mock:b,mock:c",
+  "work": "examples/demo/work",
+  "out": "examples/demo/site/index.html",
+  "now": "2026-06-30",
+  "show_excerpts": true,
+  "rules": {
+    "external": [
+      {
+        "skill": "Fine arts",
+        "date": "2025-06-10",
+        "level": "B",
+        "note": "Example: work accepted to a juried exhibition"
+      }
+    ]
+  },
+  "guide": "examples/demo/guide"
+}

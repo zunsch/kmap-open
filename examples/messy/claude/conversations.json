@@ -1,0 +1,122 @@
+[
+ {
+  "uuid": "3c1ae917-43fb-9fbc-d89c-36b2130f27b2",
+  "name": "Cognitive dissonance reading",
+  "created_at": "2026-03-10T15:00:00.000000Z",
+  "updated_at": "2026-03-10T15:01:00.000000Z",
+  "chat_messages": [
+   {
+    "uuid": "3b1185d9-3489-22d7-c1a6-24dcbab5b373",
+    "sender": "human",
+    "text": "I just read the Festinger and Carlsmith 1959 study for my intro psych class. My summary: people paid $1 to lie that a boring task was fun later rated it as more enjoyable than people paid $20, because the small payment wasn't enough to justify the lie, so they changed their attitude instead. Is that a fair summary and what are the main criticisms?",
+    "created_at": "2026-03-10T15:00:00.000000Z"
+   },
+   {
+    "uuid": "75d8d8a4-f9c9-c679-a661-f62cbd65680c",
+    "sender": "assistant",
+    "text": "That is a fair summary. Main criticisms include the small sample, demand characteristics, and later alternative accounts like self-perception theory...",
+    "created_at": "2026-03-10T15:01:00.000000Z"
+   }
+  ]
+ },
+ {
+  "uuid": "13a5397f-61ef-7bd1-d874-bc797e736d5f",
+  "name": "Index funds vs savings",
+  "created_at": "2026-04-08T15:00:00.000000Z",
+  "updated_at": "2026-04-08T15:01:00.000000Z",
+  "chat_messages": [
+   {
+    "uuid": "498dbfa8-af06-bcf7-e914-57db7aa068f1",
+    "sender": "human",
+    "text": "I have about 6000 dollars in a regular savings account doing nothing. Should I move it into an index fund or a high-yield savings account? I might need some of it in a year for a move. What would you consider?",
+    "created_at": "2026-04-08T15:00:00.000000Z"
+   },
+   {
+    "uuid": "a1feb624-9df2-025f-0bf7-a4bdc458272f",
+    "sender": "assistant",
+    "text": "If you may need it within a year, a high-yield savings account is usually the safer choice...",
+    "created_at": "2026-04-08T15:01:00.000000Z"
+   }
+  ]
+ },
+ {
+  "uuid": "998648e0-13d5-316f-32c3-2444a48c1d5c",
+  "name": "First bouldering session",
+  "created_at": "2026-04-12T15:00:00.000000Z",
+  "updated_at": "2026-04-12T15:01:00.000000Z",
+  "chat_messages": [
+   {
+    "uuid": "a6caf4a3-4102-3aed-54ef-125a25bda659",
+    "sender": "human",
+    "text": "Went bouldering for the first time today at the gym near work. Sent three V0s and one V1, failed a V2 maybe ten times because I kept pulling with my arms instead of pushing with my legs. Forearms are destroyed. What should I focus on for the next few sessions?",
+    "created_at": "2026-04-12T15:00:00.000000Z"
+   },
+   {
+    "uuid": "9f03bc5a-4dee-4812-b161-07f1be437c7b",
+    "sender": "assistant",
+    "text": "Great first session. Focus on footwork: quiet feet, looking at each foothold until your foot is on it...",
+    "created_at": "2026-04-12T15:01:00.000000Z"
+   }
+  ]
+ },
+ {
+  "uuid": "7b7fec4b-0331-2ead-2229-30ae9158d4a8",
+  "name": "Essay ending again",
+  "created_at": "2026-07-10T15:00:00.000000Z",
+  "updated_at": "2026-07-10T15:01:00.000000Z",
+  "chat_messages": [
+   {
+    "uuid": "f8f659ac-44ce-4ab3-7c5d-42dc0f877ae3",
+    "sender": "human",
+    "text": "Pasting my grandmother essay again from back in May, I haven't changed anything. Can you look only at the last two sentences and tell me if the ending is too neat?\n\nMy grandmother's kitchen had a radio that only got one station, and it was always on. When I think of her I hear the weather report before I see her face. She cooked without measuring, and when I asked how much salt, she said \"until it looks right,\" which annoyed me for years. Now I cook the same way and I understand that she was not being vague. She was describing a kind of attention that cannot be written as a number. The kitchen was small and too hot in summer, and the linoleum was peeling by the stove where she stood for forty years. When the house was sold I took nothing from it except the habit of tasting as I go. I think that is what people mean by inheritance: not the objects, but the way your hands move without asking you first.",
+    "created_at": "2026-07-10T15:00:00.000000Z"
+   },
+   {
+    "uuid": "37bac233-b133-0c3f-197a-14e2ac084ba5",
+    "sender": "assistant",
+    "text": "The ending lands well; if anything, \"without asking you first\" is the strongest phrase, so you could cut the sentence before it...",
+    "created_at": "2026-07-10T15:01:00.000000Z"
+   }
+  ]
+ },
+ {
+  "uuid": "b578909c-4a75-91f2-7d57-5d17acfb2d5e",
+  "name": "Moving essay",
+  "created_at": "2026-05-20T15:00:00.000000Z",
+  "updated_at": "2026-05-20T15:01:00.000000Z",
+  "chat_messages": [
+   {
+    "uuid": "774510ca-76f4-251e-4919-61a1843baee9",
+    "sender": "human",
+    "text": "Here is the final version of the essay about moving cities. To be honest I wrote this one together with an AI: I gave it my notes and we went back and forth on every paragraph, so maybe half the sentences are its wording. I'm submitting it to the community newsletter's open call.\n\nMoving to a new city at twenty-nine felt less like a fresh start and more like being erased. Nobody knew my coffee order, nobody knew which streets I avoided, and for the first month I spoke more to the bus driver than to anyone else. What changed it was small: a laundromat with a bulletin board, a sign-up sheet for a Tuesday walking group, a woman who remembered my name the second week. A city does not welcome you; it lets you build a place in it one repetition at a time. Belonging, I learned, is a habit before it is a feeling.",
+    "created_at": "2026-05-20T15:00:00.000000Z"
+   },
+   {
+    "uuid": "fe48ef63-1e56-3408-c465-3cde776200b5",
+    "sender": "assistant",
+    "text": "Thanks for being upfront about how it was written. It reads clearly...",
+    "created_at": "2026-05-20T15:01:00.000000Z"
+   }
+  ]
+ },
+ {
+  "uuid": "4fc9e918-3302-0ccd-8c90-473ee4c717fd",
+  "name": "Retirement account question",
+  "created_at": "2026-07-22T15:00:00.000000Z",
+  "updated_at": "2026-07-22T15:01:00.000000Z",
+  "chat_messages": [
+   {
+    "uuid": "7912ef4a-efae-5d4e-15fa-8b65fa6672cd",
+    "sender": "human",
+    "text": "My new job offers a retirement plan with an employer match up to 4 percent. Is it always worth contributing at least up to the match, and what's the difference between the target-date fund and the S&P 500 option they list?",
+    "created_at": "2026-07-22T15:00:00.000000Z"
+   },
+   {
+    "uuid": "13932904-757f-1cba-4a22-7f39047b2c10",
+    "sender": "assistant",
+    "text": "Contributing up to the match is generally worth it because the match is an immediate return...",
+    "created_at": "2026-07-22T15:01:00.000000Z"
+   }
+  ]
+ }
+]

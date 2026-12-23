@@ -1,0 +1,96 @@
+[
+ {
+  "id": "3e9b768f-ae40-01e3-880c-b401a0506098",
+  "conversation_id": "3e9b768f-ae40-01e3-880c-b401a0506098",
+  "title": "Starting guitar as an adult",
+  "create_time": 1788447600.0,
+  "update_time": 1788448200.0,
+  "mapping": {
+   "74fa9412-00d9-3534-4387-ee7b7d42646f": {
+    "id": "74fa9412-00d9-3534-4387-ee7b7d42646f",
+    "parent": null,
+    "children": [
+     "eeb89ff1-bf8e-51aa-11f2-d44dcc35e834"
+    ],
+    "message": {
+     "id": "74fa9412-00d9-3534-4387-ee7b7d42646f",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1788447600.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm 34 and I just bought a cheap acoustic guitar. Where should I even start? Should I learn chords first or scales, and how many minutes a day is realistic if I work full time?"
+      ]
+     }
+    }
+   },
+   "eeb89ff1-bf8e-51aa-11f2-d44dcc35e834": {
+    "id": "eeb89ff1-bf8e-51aa-11f2-d44dcc35e834",
+    "parent": "74fa9412-00d9-3534-4387-ee7b7d42646f",
+    "children": [],
+    "message": {
+     "id": "eeb89ff1-bf8e-51aa-11f2-d44dcc35e834",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1788447660.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Start with a few open chords (E minor, G, C, D) and simple strumming. 15-20 minutes a day is plenty..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "1789819f-8902-dafc-e5d9-fe8180c2b5f1",
+  "conversation_id": "1789819f-8902-dafc-e5d9-fe8180c2b5f1",
+  "title": "Monstera yellow leaves",
+  "create_time": 1791817200.0,
+  "update_time": 1791817800.0,
+  "mapping": {
+   "bee80626-10e8-ad01-86a7-4a63a8c7d9e0": {
+    "id": "bee80626-10e8-ad01-86a7-4a63a8c7d9e0",
+    "parent": null,
+    "children": [
+     "cf28f65e-408f-c146-794e-c926bc9e28ea"
+    ],
+    "message": {
+     "id": "bee80626-10e8-ad01-86a7-4a63a8c7d9e0",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1791817200.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "My monstera has two leaves turning yellow from the edges. I water it about once a week. I'm an accountant so I'm fine with numbers but hopeless with plants. Is it overwatering, light, or something else?"
+      ]
+     }
+    }
+   },
+   "cf28f65e-408f-c146-794e-c926bc9e28ea": {
+    "id": "cf28f65e-408f-c146-794e-c926bc9e28ea",
+    "parent": "bee80626-10e8-ad01-86a7-4a63a8c7d9e0",
+    "children": [],
+    "message": {
+     "id": "cf28f65e-408f-c146-794e-c926bc9e28ea",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1791817260.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Yellowing from the edges with weekly watering often points to overwatering, especially if the pot has poor drainage..."
+      ]
+     }
+    }
+   }
+  }
+ }
+]

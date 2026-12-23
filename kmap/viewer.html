@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>kmap</title>
+<style>
+:root{--bg:#0b0f1a;--card:#121829;--ink:#e8ecf6;--mute:#8d97b0;--line:#26304a;--E:#8a93a8;--D:#7fb6ff;--C:#7fe0c4;--B:#ffd166;--A:#ff8fab;--S:#ffffff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;z-index:3;background:rgba(11,15,26,.95);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header h1{font-size:16px;margin:0}header input[type=range]{flex:1;min-width:180px;accent-color:#bfe9ff}
+#when{font-variant-numeric:tabular-nums;color:#bfe9ff;min-width:64px}.stat{color:var(--mute);font-size:12.5px}
+main{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:16px;padding:16px}@media(max-width:820px){main{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+#tree{max-height:calc(100vh - 110px);overflow:auto}#tree details{margin-left:10px}#tree summary{cursor:pointer;color:#c9d0e0;padding:2px 0}
+.leaf{display:flex;gap:8px;align-items:center;padding:2px 4px 2px 18px;border-radius:6px;cursor:pointer}.leaf:hover,.leaf.sel{background:#1b2338}
+.g{display:inline-block;min-width:20px;text-align:center;border-radius:6px;font-weight:700;font-size:12px;color:#0b0f1a}.leaf.off{color:#5f6a84}
+.g.F{background:transparent;border:1px dashed #44506c;color:#44506c}
+h2{font-size:18px;margin:4px 0 8px}.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:5px 0;font-size:13px}.row span:first-child{color:var(--mute)}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:4px 4px 0 0;color:#bfe9ff}.warn{color:#ffc58a;border-color:#ffc58a66}
+.ev{font-size:12.5px;border-bottom:1px dashed var(--line);padding:4px 0}.ev time{color:var(--mute);margin-right:8px}
+.tlbar{display:flex;gap:2px;margin:6px 0}.tlbar i{flex:1;height:12px;border-radius:2px;background:#1b2338}
+svg text{fill:#c9d0e0;font-size:11px}.note{color:var(--mute);font-size:12px;margin-top:8px}
+</style></head><body>
+<header><h1 data-i="title">kmap</h1><input id="t" type="range"><span id="when"></span><span class="stat" id="stat"></span><button id="lang" style="background:#1b2338;color:#bfe9ff;border:1px solid #26304a;border-radius:8px;padding:3px 10px;cursor:pointer">中文</button></header>
+<main><section class="panel" id="tree"></section><section><div class="panel" id="card"><p class="note" data-i="hint"></p></div>
+<div class="panel" style="margin-top:16px"><b data-i="curves"></b> <span class="note" data-i="curvesNote"></span><div id="chart"></div></div></section></main>
+<script>
+const D=/*DATA*/{};
+const GC={E:'var(--E)',D:'var(--D)',C:'var(--C)',B:'var(--B)',A:'var(--A)',S:'var(--S)'};
+const I18N={
+en:{title:'kmap',hint:'Pick any skill on the left to see its level, timeline, evidence, and why it is or isn\'t lit.',curves:'Growth curves by area',
+ curvesNote:'(VALUE rubrics 1 to 4; artwork on a portfolio rubric 1 to 5). Yellow lines are stage reference points: the VALUE scale spans all of university, so 2 is the most common level for undergraduates, not "half marks". They apply to VALUE scores only.',
+ lit:'lit',notLit:'not lit',noEv:'Why it isn\'t lit: none of your data shows evidence of it yet.',notYet:(t,f)=>`Not lit yet at ${t}: the earliest evidence is from ${f}.`,
+ level:'Level now',quality:'Quality estimate',qual:(e,n,c)=>`${e} from ${n} qualifying pieces (${c})`,pending:'Fewer than 3 qualifying pieces: quality not estimated yet',
+ vs:(l,v,d)=>`; ${d>=0?'above':'below'} ${l} (${v}) by ${Math.abs(d).toFixed(2)}`,last:'Most recent evidence',
+ stale:(g,l)=>`Unused for a while: no new evidence for ${g} months (unpractised skills lose about half their gains in roughly ${l} months)`,
+ change:'Level history',ext:'Outside recognition',self:'Your own rating',unrated:'not rated',selfDiff:d=>d?`${d>0?d+' above':(-d)+' below'} the evidence`:'matches the evidence',
+ used:n=>`Pieces used for scoring: ${n}`,few:'Not enough data to draw curves yet.',
+ G:{F:'not lit',E:'touched',D:'did it',C:'skilled',B:'advanced',A:'a body of work',S:'peer level'}},
+zh:{title:'知识地图',hint:'点左边任意一项技能，看它的等级、时间线、证据和没亮的原因。',curves:'各领域成长曲线',
+ curvesNote:'（VALUE 量表 1 到 4；作品用作品集量表 1 到 5）。黄线是同阶段参考：VALUE 量表覆盖整个大学，2 分是大学生最常见的水平，不是"一半"。参考线只适用于 VALUE 分数。',
+ lit:'点亮',notLit:'未点亮',noEv:'没亮的原因：所有输入的数据里都没有它的证据。',notYet:(t,f)=>`${t} 时还没亮：最早的证据在 ${f}。`,
+ level:'现在的等级',quality:'质量估计',qual:(e,n,c)=>`${e}，${n} 件合格材料（${c}）`,pending:'合格材料不到 3 件，质量待定',
+ vs:(l,v,d)=>`；比${l}（${v}）${d>=0?'高':'低'} ${Math.abs(d).toFixed(2)}`,last:'最近一次证据',
+ stale:(g,l)=>`久未使用：${g} 个月没有新证据（不练的技能大约 ${l} 个月退掉一半的进步）`,
+ change:'等级变化',ext:'外部评价',self:'你的自评',unrated:'未评',selfDiff:d=>d?`比证据${d>0?'高':'低'} ${Math.abs(d)} 级`:'和证据一致',
+ used:n=>`评分用到的材料 ${n} 件`,few:'数据还不够画曲线。',
+ G:{F:'未点亮',E:'碰过',D:'做过',C:'熟手',B:'精英',A:'成体系',S:'同行级'}}};
+let LANG=(()=>{try{return localStorage.getItem('kmap_lang')||D.lang||'en'}catch(e){return D.lang||'en'}})();const tx=()=>I18N[LANG]||I18N.en;
+function applyLang(){document.documentElement.lang=LANG==='zh'?'zh':'en';document.querySelectorAll('[data-i]').forEach(e=>e.textContent=tx()[e.dataset.i]);document.getElementById('lang').textContent=LANG==='zh'?'English':'中文'}
+const GN=new Proxy({},{get:(_,k)=>tx().G[k]});
+const MO=D.months;const tr=document.getElementById('t');tr.min=0;tr.max=MO.length-1;tr.value=MO.length-1;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let SEL=null;const T=()=>MO[+tr.value];
+function gAt(s,t){const x=D.skills[s];if(!x)return'F';let g='F';for(const [m,v] of x.tl){if(m<=t)g=v;else break}return g}
+const OPEN=new Set();let FIRST=true;
+const anyLit=n=>n.t==='leaf'?gAt(n.n,T())!=='F':(n.k||[]).some(anyLit);
+function tree(){const t=T();let lit=0,tot=0;
+ const rec=(n,path='')=>{const P=path+'/'+n.n;if(n.t==='leaf'){tot++;const g=gAt(n.n,t);if(g!=='F')lit++;return `<div class="leaf ${g==='F'?'off':''} ${SEL===n.n?'sel':''}" data-s="${esc(n.n)}"><span class="g ${g}" style="background:${GC[g]||''}">${g==='F'?'·':g}</span>${esc(n.n)}</div>`}
+  if(FIRST&&anyLit(n))OPEN.add(P);
+  return `<details data-p="${esc(P)}" ${OPEN.has(P)?'open':''}><summary>${esc(n.n)}</summary>${(n.k||[]).map(c=>rec(c,P)).join('')}</details>`};
+ document.getElementById('tree').innerHTML=(D.tree.k||[]).map(c=>rec(c)).join('');FIRST=false;
+ document.getElementById('when').textContent=t;document.getElementById('stat').textContent=`${tx().lit} ${lit} / ${tot}`;
+ document.querySelectorAll('.leaf').forEach(el=>el.onclick=()=>{SEL=el.dataset.s;card();document.querySelectorAll('.leaf').forEach(x=>x.classList.toggle('sel',x===el))});
+ document.querySelectorAll('#tree details').forEach(d=>d.ontoggle=()=>{d.open?OPEN.add(d.dataset.p):OPEN.delete(d.dataset.p)})}
+function card(){if(!SEL)return;const s=SEL,x=D.skills[s],t=T(),g=gAt(s,t);let h=`<h2>${esc(s)} <span class="g ${g}" style="background:${GC[g]||''};padding:0 6px">${g==='F'?tx().notLit:g}</span></h2>`;
+ if(!x){h+=`<p class="tag">${tx().noEv}</p>`;document.getElementById('card').innerHTML=h;return}
+ if(g==='F')h+=`<p class="tag">${tx().notYet(t,esc(x.first))}</p>`;
+ h+=`<div class="row"><span>${tx().level}</span><span>${x.g} (${GN[x.g]})</span></div>`;
+ if(x.est!=null&&x.n>=3){const N0=(D.norms||[])[0];const rel=(N0&&x.construct!=='work')?tx().vs(esc(LANG==='zh'&&N0.label_zh?N0.label_zh:N0.label),N0.v,x.est-N0.v):'';h+=`<div class="row"><span>${tx().quality}</span><span>${tx().qual(x.est,x.n,esc(x.construct))}${rel}</span></div>`}
+ else h+=`<div class="row"><span>${tx().quality}</span><span>${tx().pending}</span></div>`;
+ const gap=(()=>{const [a,b]=x.last.split('-').map(Number),[c,d]=t.split('-').map(Number);return (c-a)*12+(d-b)})();
+ const lim=(D.slow||[]).includes(s)?11:6.5;
+ h+=`<div class="row"><span>${tx().last}</span><span>${esc(x.last)}</span></div>`+(gap>lim?`<span class="tag warn">${tx().stale(gap,lim)}</span>`:'');
+ h+=`<div class="row"><span>${tx().change}</span><span>${x.tl.map(([m,v])=>m+' '+v).join(' → ')}</span></div>`;
+ if(x.ext.length)h+=`<div class="row"><span>${tx().ext}</span><span>${x.ext.map(esc).join('; ')}</span></div>`;
+ const self=(()=>{try{return JSON.parse(localStorage.getItem('kmap_self')||'{}')}catch(e){return{}}})();
+ h+=`<div class="row"><span>${tx().self}</span><span><select id="selfg"><option value="">${tx().unrated}</option>${'EDCBA'.split('').map(v=>`<option ${self[s]===v?'selected':''}>${v}</option>`).join('')}</select> ${self[s]?(()=>{const d='FEDCBAS'.indexOf(self[s])-'FEDCBAS'.indexOf(x.g);return tx().selfDiff(d)})():''}</span></div>`;
+ if(x.ev.length)h+=`<details><summary>${tx().used(x.ev.length)}</summary>${x.ev.filter(e=>e[0]<=t+'-31').map(([d,ty,sc,id])=>`<div class="ev"><time>${d.slice(0,7)}</time><b>${esc(ty)} ${sc}</b> ${esc((D.excerpts||{})[id]||'')}</div>`).join('')}</details>`;
+ document.getElementById('card').innerHTML=h;const se=document.getElementById('selfg');if(se)se.onchange=()=>{const o=self;if(se.value)o[s]=se.value;else delete o[s];try{localStorage.setItem('kmap_self',JSON.stringify(o))}catch(e){};card()}}
+function chart(){const C=D.curves||{},ks=Object.keys(C).filter(k=>C[k].length>2);if(!ks.length){document.getElementById('chart').innerHTML='<p class="note">'+tx().few+'</p>';return}
+ const W=Math.min(820,document.getElementById('chart').clientWidth||700),H=260,m={l:34,r:120,t:10,b:22};const x0=MO[0],x1=MO[MO.length-1];
+ const X=s=>{const i=MO.indexOf(s.slice(0,7));return m.l+(W-m.l-m.r)*(i<0?0:i)/(MO.length-1||1)};const Y=v=>H-m.b-(H-m.t-m.b)*(v-1)/4;
+ const pal=['#7fe0c4','#ffd166','#7fb6ff','#ff8fab','#c3a6ff','#ffb35c','#9be29b','#a7e3ff'];let g='';
+ [1,2,3,4,5].forEach(v=>{g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#26304a"/><text x="4" y="${Y(v)+4}">${v}</text>`});
+ (D.norms||[]).forEach((n,j)=>{g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(n.v)}" y2="${Y(n.v)}" stroke="#ffe08a" stroke-opacity="${j?.45:.8}" stroke-dasharray="${j?'5 4':''}"/><text x="${m.l+4}" y="${Y(n.v)+(j?-4:12)}" style="fill:#ffe08a;opacity:.8">${esc(LANG==='zh'&&n.label_zh?n.label_zh:n.label)} ${n.v}</text>`});
+ ks.forEach((k,i)=>{const P=C[k];g+=`<polyline fill="none" stroke="${pal[i%8]}" stroke-width="2" points="${P.map(([mo,v])=>X(mo)+','+Y(v)).join(' ')}"/><text x="${W-m.r+6}" y="${Y(P[P.length-1][1])+4}" style="fill:${pal[i%8]}">${esc(k)} ${P[P.length-1][1].toFixed(2)}</text>`});
+ g+=`<line x1="${X(T())}" x2="${X(T())}" y1="${m.t}" y2="${H-m.b}" stroke="#bfe9ff" stroke-dasharray="3 3"/>`;
+ document.getElementById('chart').innerHTML=`<svg width="${W}" height="${H}">${g}</svg>`}
+tr.oninput=()=>{tree();card();chart()};document.getElementById('lang').onclick=()=>{LANG=LANG==='zh'?'en':'zh';try{localStorage.setItem('kmap_lang',LANG)}catch(e){};applyLang();tree();card();chart()};applyLang();tree();chart();
+</script></body></html>

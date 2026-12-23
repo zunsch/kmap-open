@@ -1,0 +1,605 @@
+{
+ "n": "Knowledge map",
+ "k": [
+  {
+   "n": "Habits of mind",
+   "k": [
+    {
+     "n": "Inquiry",
+     "k": [
+      {
+       "n": "Inquiry and analysis",
+       "t": "leaf"
+      },
+      {
+       "n": "Critical thinking",
+       "t": "leaf"
+      },
+      {
+       "n": "Creative thinking",
+       "t": "leaf"
+      },
+      {
+       "n": "Problem solving",
+       "t": "leaf"
+      }
+     ]
+    },
+    {
+     "n": "Communication",
+     "k": [
+      {
+       "n": "Reading",
+       "t": "leaf"
+      },
+      {
+       "n": "Written communication",
+       "t": "leaf"
+      },
+      {
+       "n": "Oral communication",
+       "t": "leaf"
+      },
+      {
+       "n": "Quantitative literacy",
+       "t": "leaf"
+      },
+      {
+       "n": "Information literacy",
+       "t": "leaf"
+      }
+     ]
+    },
+    {
+     "n": "Self and others",
+     "k": [
+      {
+       "n": "Teamwork",
+       "t": "leaf"
+      },
+      {
+       "n": "Ethical reasoning",
+       "t": "leaf"
+      },
+      {
+       "n": "Intercultural knowledge and competence",
+       "t": "leaf"
+      },
+      {
+       "n": "Civic engagement",
+       "t": "leaf"
+      },
+      {
+       "n": "Global learning",
+       "t": "leaf"
+      }
+     ]
+    },
+    {
+     "n": "Integration and reflection",
+     "k": [
+      {
+       "n": "Integrative learning",
+       "t": "leaf"
+      },
+      {
+       "n": "Foundations and skills for lifelong learning",
+       "t": "leaf"
+      }
+     ]
+    }
+   ],
+   "dom": "Habits of mind",
+   "src": "AAC&U VALUE rubrics (16 outcomes)"
+  },
+  {
+   "n": "Fields",
+   "k": [
+    {
+     "n": "Generic programmes and qualifications",
+     "k": [
+      {
+       "n": "Basic and personal",
+       "k": [
+        {
+         "n": "Literacy and numeracy",
+         "t": "leaf"
+        },
+        {
+         "n": "Personal skills and development",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Generic"
+    },
+    {
+     "n": "Education",
+     "k": [
+      {
+       "n": "Education",
+       "k": [
+        {
+         "n": "Education science",
+         "t": "leaf"
+        },
+        {
+         "n": "Teacher training",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Education"
+    },
+    {
+     "n": "Arts and humanities",
+     "k": [
+      {
+       "n": "Arts",
+       "k": [
+        {
+         "n": "Audio-visual techniques and media production",
+         "t": "leaf"
+        },
+        {
+         "n": "Fashion, interior and industrial design",
+         "t": "leaf"
+        },
+        {
+         "n": "Fine arts",
+         "t": "leaf"
+        },
+        {
+         "n": "Handicrafts",
+         "t": "leaf"
+        },
+        {
+         "n": "Music and performing arts",
+         "t": "leaf",
+         "scale": "own"
+        }
+       ],
+       "decay": "slow"
+      },
+      {
+       "n": "Humanities (except languages)",
+       "k": [
+        {
+         "n": "Religion and theology",
+         "t": "leaf"
+        },
+        {
+         "n": "History and archaeology",
+         "t": "leaf"
+        },
+        {
+         "n": "Philosophy and ethics",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Languages",
+       "k": [
+        {
+         "n": "Language acquisition",
+         "t": "leaf",
+         "scale": "own"
+        },
+        {
+         "n": "Literature and linguistics",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Arts and humanities"
+    },
+    {
+     "n": "Social sciences, journalism and information",
+     "k": [
+      {
+       "n": "Social and behavioural sciences",
+       "k": [
+        {
+         "n": "Economics",
+         "t": "leaf"
+        },
+        {
+         "n": "Political sciences and civics",
+         "t": "leaf"
+        },
+        {
+         "n": "Psychology",
+         "t": "leaf"
+        },
+        {
+         "n": "Sociology and cultural studies",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Journalism and information",
+       "k": [
+        {
+         "n": "Journalism and reporting",
+         "t": "leaf"
+        },
+        {
+         "n": "Library, information and archival studies",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Social sciences"
+    },
+    {
+     "n": "Business, administration and law",
+     "k": [
+      {
+       "n": "Business and administration",
+       "k": [
+        {
+         "n": "Accounting and taxation",
+         "t": "leaf"
+        },
+        {
+         "n": "Finance, banking and insurance",
+         "t": "leaf"
+        },
+        {
+         "n": "Management and administration",
+         "t": "leaf"
+        },
+        {
+         "n": "Marketing and advertising",
+         "t": "leaf"
+        },
+        {
+         "n": "Wholesale and retail sales",
+         "t": "leaf"
+        },
+        {
+         "n": "Work skills",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Law",
+       "k": [
+        {
+         "n": "Law",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Business and law"
+    },
+    {
+     "n": "Natural sciences, mathematics and statistics",
+     "k": [
+      {
+       "n": "Biological and related sciences",
+       "k": [
+        {
+         "n": "Biology",
+         "t": "leaf"
+        },
+        {
+         "n": "Biochemistry",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Environment",
+       "k": [
+        {
+         "n": "Environmental sciences",
+         "t": "leaf"
+        },
+        {
+         "n": "Natural environments and wildlife",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Physical sciences",
+       "k": [
+        {
+         "n": "Chemistry",
+         "t": "leaf"
+        },
+        {
+         "n": "Earth sciences",
+         "t": "leaf"
+        },
+        {
+         "n": "Physics",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Mathematics and statistics",
+       "k": [
+        {
+         "n": "Mathematics",
+         "t": "leaf"
+        },
+        {
+         "n": "Statistics",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Natural sciences"
+    },
+    {
+     "n": "Information and communication technologies",
+     "k": [
+      {
+       "n": "ICT",
+       "k": [
+        {
+         "n": "Computer use",
+         "t": "leaf"
+        },
+        {
+         "n": "Database and network design and administration",
+         "t": "leaf"
+        },
+        {
+         "n": "Software and applications development and analysis",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "ICT"
+    },
+    {
+     "n": "Engineering, manufacturing and construction",
+     "k": [
+      {
+       "n": "Engineering and engineering trades",
+       "k": [
+        {
+         "n": "Chemical engineering and processes",
+         "t": "leaf"
+        },
+        {
+         "n": "Environmental protection technology",
+         "t": "leaf"
+        },
+        {
+         "n": "Electricity and energy",
+         "t": "leaf"
+        },
+        {
+         "n": "Electronics and automation",
+         "t": "leaf"
+        },
+        {
+         "n": "Mechanics and metal trades",
+         "t": "leaf"
+        },
+        {
+         "n": "Motor vehicles, ships and aircraft",
+         "t": "leaf"
+        }
+       ],
+       "decay": "slow"
+      },
+      {
+       "n": "Manufacturing and processing",
+       "k": [
+        {
+         "n": "Food processing",
+         "t": "leaf"
+        },
+        {
+         "n": "Materials (glass, paper, plastic and wood)",
+         "t": "leaf"
+        },
+        {
+         "n": "Textiles (clothes, footwear and leather)",
+         "t": "leaf"
+        },
+        {
+         "n": "Mining and extraction",
+         "t": "leaf"
+        }
+       ],
+       "decay": "slow"
+      },
+      {
+       "n": "Architecture and construction",
+       "k": [
+        {
+         "n": "Architecture and town planning",
+         "t": "leaf"
+        },
+        {
+         "n": "Building and civil engineering",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Engineering"
+    },
+    {
+     "n": "Agriculture, forestry, fisheries and veterinary",
+     "k": [
+      {
+       "n": "Agriculture",
+       "k": [
+        {
+         "n": "Crop and livestock production",
+         "t": "leaf"
+        },
+        {
+         "n": "Horticulture",
+         "t": "leaf"
+        }
+       ],
+       "decay": "slow"
+      },
+      {
+       "n": "Forestry, fisheries, veterinary",
+       "k": [
+        {
+         "n": "Forestry",
+         "t": "leaf"
+        },
+        {
+         "n": "Fisheries",
+         "t": "leaf"
+        },
+        {
+         "n": "Veterinary",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Agriculture"
+    },
+    {
+     "n": "Health and welfare",
+     "k": [
+      {
+       "n": "Health",
+       "k": [
+        {
+         "n": "Dental studies",
+         "t": "leaf"
+        },
+        {
+         "n": "Medicine",
+         "t": "leaf"
+        },
+        {
+         "n": "Nursing and midwifery",
+         "t": "leaf"
+        },
+        {
+         "n": "Medical diagnostic and treatment technology",
+         "t": "leaf"
+        },
+        {
+         "n": "Therapy and rehabilitation",
+         "t": "leaf"
+        },
+        {
+         "n": "Pharmacy",
+         "t": "leaf"
+        },
+        {
+         "n": "Traditional and complementary medicine and therapy",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Welfare",
+       "k": [
+        {
+         "n": "Care of the elderly and of disabled adults",
+         "t": "leaf"
+        },
+        {
+         "n": "Child care and youth services",
+         "t": "leaf"
+        },
+        {
+         "n": "Social work and counselling",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Health and welfare"
+    },
+    {
+     "n": "Services",
+     "k": [
+      {
+       "n": "Personal services",
+       "k": [
+        {
+         "n": "Domestic services",
+         "t": "leaf"
+        },
+        {
+         "n": "Hair and beauty services",
+         "t": "leaf"
+        },
+        {
+         "n": "Hotel, restaurants and catering",
+         "t": "leaf"
+        },
+        {
+         "n": "Sports",
+         "t": "leaf",
+         "scale": "own"
+        },
+        {
+         "n": "Travel, tourism and leisure",
+         "t": "leaf"
+        }
+       ],
+       "decay": "slow"
+      },
+      {
+       "n": "Hygiene and occupational health",
+       "k": [
+        {
+         "n": "Community sanitation",
+         "t": "leaf"
+        },
+        {
+         "n": "Occupational health and safety",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Security services",
+       "k": [
+        {
+         "n": "Military and defence",
+         "t": "leaf"
+        },
+        {
+         "n": "Protection of persons and property",
+         "t": "leaf"
+        }
+       ]
+      },
+      {
+       "n": "Transport services",
+       "k": [
+        {
+         "n": "Transport services",
+         "t": "leaf"
+        }
+       ]
+      }
+     ],
+     "dom": "Services"
+    }
+   ],
+   "src": "UNESCO ISCED-F 2013 (broad and narrow fields; leaves are detailed fields, lightly merged)"
+  }
+ ]
+}

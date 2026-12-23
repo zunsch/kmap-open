@@ -1,0 +1,697 @@
+[
+ {
+  "id": "c2d038f2-87d4-5db7-a82c-de9ab726d8ce",
+  "title": "ser vs estar",
+  "create_time": 1736708400.0,
+  "mapping": {
+   "3fe14d9d-1009-5576-a483-6bd542b79cdc": {
+    "id": "3fe14d9d-1009-5576-a483-6bd542b79cdc",
+    "parent": null,
+    "children": [
+     "ade89f80-defe-5c0e-ad6a-706957bde151"
+    ],
+    "message": {
+     "id": "3fe14d9d-1009-5576-a483-6bd542b79cdc",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1736708400.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "how do I know when to use ser vs estar in spanish? my abuela always corrects me"
+      ]
+     }
+    }
+   },
+   "ade89f80-defe-5c0e-ad6a-706957bde151": {
+    "id": "ade89f80-defe-5c0e-ad6a-706957bde151",
+    "parent": "3fe14d9d-1009-5576-a483-6bd542b79cdc",
+    "children": [],
+    "message": {
+     "id": "ade89f80-defe-5c0e-ad6a-706957bde151",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1736708460.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Ser is for identity and lasting traits; estar for states and location..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "38753fae-4981-50da-a81e-803bf21271b2",
+  "title": "cracked bowl",
+  "create_time": 1738617000.0,
+  "mapping": {
+   "891ac1ee-6cd7-57cc-885f-1c2169f6e271": {
+    "id": "891ac1ee-6cd7-57cc-885f-1c2169f6e271",
+    "parent": null,
+    "children": [
+     "3857486b-e509-551c-b344-3d6a815975e5"
+    ],
+    "message": {
+     "id": "891ac1ee-6cd7-57cc-885f-1c2169f6e271",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1738617000.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I threw my first bowl on the wheel today in the community studio. centered it after like 6 tries, walls were thick at the bottom. it cracked in the bisque firing along the base. why does that happen?"
+      ]
+     }
+    }
+   },
+   "3857486b-e509-551c-b344-3d6a815975e5": {
+    "id": "3857486b-e509-551c-b344-3d6a815975e5",
+    "parent": "891ac1ee-6cd7-57cc-885f-1c2169f6e271",
+    "children": [
+     "3b042606-3ecd-5d14-800d-45e523dd24e2"
+    ],
+    "message": {
+     "id": "3857486b-e509-551c-b344-3d6a815975e5",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1738617060.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Uneven wall thickness dries at different rates..."
+      ]
+     }
+    }
+   },
+   "3b042606-3ecd-5d14-800d-45e523dd24e2": {
+    "id": "3b042606-3ecd-5d14-800d-45e523dd24e2",
+    "parent": "3857486b-e509-551c-b344-3d6a815975e5",
+    "children": [],
+    "message": {
+     "id": "3b042606-3ecd-5d14-800d-45e523dd24e2",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1738617120.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "ok so next time trim the foot more and dry it slower under plastic. got it"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "b39d209d-8954-5713-8667-c1341cd79148",
+  "title": "trimming a mug",
+  "create_time": 1742502600.0,
+  "mapping": {
+   "e2a751c3-04c8-5b06-b2f4-3b9db4ba23b9": {
+    "id": "e2a751c3-04c8-5b06-b2f4-3b9db4ba23b9",
+    "parent": null,
+    "children": [
+     "ee985e41-8660-5e39-a9cd-5b781ec81aa8"
+    ],
+    "message": {
+     "id": "e2a751c3-04c8-5b06-b2f4-3b9db4ba23b9",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1742502600.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "second time at the studio. I trimmed the foot ring on a mug this time and pulled a handle. the handle attached at leather hard and it did not crack! walls are about 6mm now. pic of my notes: clay=B-mix, dried 3 days under plastic"
+      ]
+     }
+    }
+   },
+   "ee985e41-8660-5e39-a9cd-5b781ec81aa8": {
+    "id": "ee985e41-8660-5e39-a9cd-5b781ec81aa8",
+    "parent": "e2a751c3-04c8-5b06-b2f4-3b9db4ba23b9",
+    "children": [],
+    "message": {
+     "id": "ee985e41-8660-5e39-a9cd-5b781ec81aa8",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1742502660.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "That is a big improvement..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "f1184984-4b88-5e98-9e8d-30eb8432a1db",
+  "title": "photo renamer",
+  "create_time": 1743861600.0,
+  "mapping": {
+   "7b09a971-b73c-57ad-8fdc-94d5433d3eab": {
+    "id": "7b09a971-b73c-57ad-8fdc-94d5433d3eab",
+    "parent": null,
+    "children": [
+     "d6609c65-58bd-57fa-98f5-6134330e91e3"
+    ],
+    "message": {
+     "id": "7b09a971-b73c-57ad-8fdc-94d5433d3eab",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1743861600.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I wrote my first python script ever, it renames my ceramic photos by date:\nimport os\nfor f in os.listdir(\".\"):\n    if f.endswith(\".jpg\"):\n        os.rename(f, \"2025_\"+f)\nit works but it renamed twice when I ran it again lol. how do I stop that?"
+      ]
+     }
+    }
+   },
+   "d6609c65-58bd-57fa-98f5-6134330e91e3": {
+    "id": "d6609c65-58bd-57fa-98f5-6134330e91e3",
+    "parent": "7b09a971-b73c-57ad-8fdc-94d5433d3eab",
+    "children": [],
+    "message": {
+     "id": "d6609c65-58bd-57fa-98f5-6134330e91e3",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1743861660.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Check whether the name already starts with the prefix..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "6cf0c105-bfcd-5be3-aea6-be556277da5a",
+  "title": "sourdough starter",
+  "create_time": 1746954000.0,
+  "mapping": {
+   "ce5e08da-c96f-5c86-a71e-c84783ce3c72": {
+    "id": "ce5e08da-c96f-5c86-a71e-c84783ce3c72",
+    "parent": null,
+    "children": [
+     "ed5e0e18-99af-54cb-a316-ddc6b60068a2"
+    ],
+    "message": {
+     "id": "ce5e08da-c96f-5c86-a71e-c84783ce3c72",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1746954000.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "day 6 of my sourdough starter, it doubled in 5 hours today. fed it 1:1:1 with whole wheat. is it ready to bake?"
+      ]
+     }
+    }
+   },
+   "ed5e0e18-99af-54cb-a316-ddc6b60068a2": {
+    "id": "ed5e0e18-99af-54cb-a316-ddc6b60068a2",
+    "parent": "ce5e08da-c96f-5c86-a71e-c84783ce3c72",
+    "children": [],
+    "message": {
+     "id": "ed5e0e18-99af-54cb-a316-ddc6b60068a2",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1746954060.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "If it doubles reliably within 4 to 8 hours..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "98901a2d-ad1f-5991-941b-f6d14359a258",
+  "title": "glaze test tiles",
+  "create_time": 1749592800.0,
+  "mapping": {
+   "bda146e1-d58c-5afb-bffb-5240ab006b93": {
+    "id": "bda146e1-d58c-5afb-bffb-5240ab006b93",
+    "parent": null,
+    "children": [
+     "d693b96b-fa8f-5a85-85e5-88dfa9199bde"
+    ],
+    "message": {
+     "id": "bda146e1-d58c-5afb-bffb-5240ab006b93",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1749592800.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "made 12 glaze test tiles: 3 glazes x 2 thicknesses x 2 clays. the celadon went glassy on porcelain and crawled on stoneware when thick. writing down every result in my notebook now"
+      ]
+     }
+    }
+   },
+   "d693b96b-fa8f-5a85-85e5-88dfa9199bde": {
+    "id": "d693b96b-fa8f-5a85-85e5-88dfa9199bde",
+    "parent": "bda146e1-d58c-5afb-bffb-5240ab006b93",
+    "children": [],
+    "message": {
+     "id": "d693b96b-fa8f-5a85-85e5-88dfa9199bde",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1749592860.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "That is a well designed test..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "16690649-5f68-599e-9c30-45099dc78034",
+  "title": "first loaf",
+  "create_time": 1752948000.0,
+  "mapping": {
+   "40dd5dfd-e0a1-562f-b67a-56c6f7585f75": {
+    "id": "40dd5dfd-e0a1-562f-b67a-56c6f7585f75",
+    "parent": null,
+    "children": [
+     "beb7e64d-ca00-56f9-af6a-b2804beb55fa"
+    ],
+    "message": {
+     "id": "40dd5dfd-e0a1-562f-b67a-56c6f7585f75",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1752948000.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "baked my first real sourdough loaf. 75% hydration was too wet, it spread flat. ear did not open. next one I will drop to 70% and do a longer cold proof"
+      ]
+     }
+    }
+   },
+   "beb7e64d-ca00-56f9-af6a-b2804beb55fa": {
+    "id": "beb7e64d-ca00-56f9-af6a-b2804beb55fa",
+    "parent": "40dd5dfd-e0a1-562f-b67a-56c6f7585f75",
+    "children": [],
+    "message": {
+     "id": "beb7e64d-ca00-56f9-af6a-b2804beb55fa",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1752948060.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Good diagnosis..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "749cfd72-2a6b-5747-bad9-e3bfdcd3aee4",
+  "title": "hydration again",
+  "create_time": 1757239200.0,
+  "mapping": {
+   "2b56dd7e-bbc1-50f5-95f4-b4a5171415a7": {
+    "id": "2b56dd7e-bbc1-50f5-95f4-b4a5171415a7",
+    "parent": null,
+    "children": [
+     "8fa7018c-5e46-5ff3-bf60-9f589bee5056"
+    ],
+    "message": {
+     "id": "2b56dd7e-bbc1-50f5-95f4-b4a5171415a7",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1757239200.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "loaf #4: 70% hydration, 14h cold proof, scored at 30 degrees. finally got an ear and open crumb. keeping a bake log with temps"
+      ]
+     }
+    }
+   },
+   "8fa7018c-5e46-5ff3-bf60-9f589bee5056": {
+    "id": "8fa7018c-5e46-5ff3-bf60-9f589bee5056",
+    "parent": "2b56dd7e-bbc1-50f5-95f4-b4a5171415a7",
+    "children": [],
+    "message": {
+     "id": "8fa7018c-5e46-5ff3-bf60-9f589bee5056",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1757239260.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Nice progression..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "e575b5c8-b56c-583f-b917-8ca6be665179",
+  "title": "climbing gym",
+  "create_time": 1759435200.0,
+  "mapping": {
+   "d6fd5959-3415-5927-8dfe-258c716e5098": {
+    "id": "d6fd5959-3415-5927-8dfe-258c716e5098",
+    "parent": null,
+    "children": [
+     "04a33c62-84df-5d49-8ba6-3df6aa5664ad"
+    ],
+    "message": {
+     "id": "d6fd5959-3415-5927-8dfe-258c716e5098",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1759435200.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "tried bouldering for the first time with my roommate, did two V1s. forearms are dead"
+      ]
+     }
+    }
+   },
+   "04a33c62-84df-5d49-8ba6-3df6aa5664ad": {
+    "id": "04a33c62-84df-5d49-8ba6-3df6aa5664ad",
+    "parent": "d6fd5959-3415-5927-8dfe-258c716e5098",
+    "children": [],
+    "message": {
+     "id": "04a33c62-84df-5d49-8ba6-3df6aa5664ad",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1759435260.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Welcome to climbing..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "594e0ff1-6237-5796-b85d-da864fb17662",
+  "title": "climbing again",
+  "create_time": 1760990400.0,
+  "mapping": {
+   "f3afbdfe-9564-516d-b2b5-7ffc5b5e0ea6": {
+    "id": "f3afbdfe-9564-516d-b2b5-7ffc5b5e0ea6",
+    "parent": null,
+    "children": [
+     "ca6135d7-ca50-5e45-a732-7fd80c074b7d"
+    ],
+    "message": {
+     "id": "f3afbdfe-9564-516d-b2b5-7ffc5b5e0ea6",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1760990400.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "went bouldering again, still stuck on V2 overhangs. how do I use my feet better?"
+      ]
+     }
+    }
+   },
+   "ca6135d7-ca50-5e45-a732-7fd80c074b7d": {
+    "id": "ca6135d7-ca50-5e45-a732-7fd80c074b7d",
+    "parent": "f3afbdfe-9564-516d-b2b5-7ffc5b5e0ea6",
+    "children": [],
+    "message": {
+     "id": "ca6135d7-ca50-5e45-a732-7fd80c074b7d",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1760990460.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Keep hips close to the wall..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "cf2a9e0b-b3a7-589c-8df6-626d2ec505b4",
+  "title": "stats quiz",
+  "create_time": 1763163600.0,
+  "mapping": {
+   "025c71a4-5817-5d75-ab85-64e6dc5bec46": {
+    "id": "025c71a4-5817-5d75-ab85-64e6dc5bec46",
+    "parent": null,
+    "children": [
+     "a1388714-ad68-5813-9497-5808787596fb"
+    ],
+    "message": {
+     "id": "025c71a4-5817-5d75-ab85-64e6dc5bec46",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1763163600.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I HATE statistics. failed the hypothesis testing quiz. I am so stupid, I will never get this, why do I even try"
+      ]
+     }
+    }
+   },
+   "a1388714-ad68-5813-9497-5808787596fb": {
+    "id": "a1388714-ad68-5813-9497-5808787596fb",
+    "parent": "025c71a4-5817-5d75-ab85-64e6dc5bec46",
+    "children": [],
+    "message": {
+     "id": "a1388714-ad68-5813-9497-5808787596fb",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1763163660.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "One quiz does not define you..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "8c0d7dbe-b45e-58ba-a0eb-879a787a3861",
+  "title": "should design be ethical",
+  "create_time": 1770652800.0,
+  "mapping": {
+   "be0b582a-1cc0-53d0-9738-16e7511ba2db": {
+    "id": "be0b582a-1cc0-53d0-9738-16e7511ba2db",
+    "parent": null,
+    "children": [
+     "3acbf417-4ece-5472-b191-d1ea9f2666a6"
+    ],
+    "message": {
+     "id": "be0b582a-1cc0-53d0-9738-16e7511ba2db",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1770652800.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "my teacher said designers are not responsible for how people use their products. I disagree. if you design a slot machine app you know what it does. but then is a knife maker responsible for stabbings? I think the difference is whether the harm is the intended use or a misuse. a slot machine app is designed to hook people, the harm IS the function. a knife is designed to cut food. so responsibility follows designed intent, not every possible use. counterpoint: intent is hard to prove. maybe responsibility follows foreseeable use weighted by how much the design encourages it"
+      ]
+     }
+    }
+   },
+   "3acbf417-4ece-5472-b191-d1ea9f2666a6": {
+    "id": "3acbf417-4ece-5472-b191-d1ea9f2666a6",
+    "parent": "be0b582a-1cc0-53d0-9738-16e7511ba2db",
+    "children": [],
+    "message": {
+     "id": "3acbf417-4ece-5472-b191-d1ea9f2666a6",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1770652860.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "That is a thoughtful distinction..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "171aaf3a-bc96-5788-b486-50841d78886a",
+  "title": "bauhaus essay",
+  "create_time": 1777813200.0,
+  "mapping": {
+   "7908c47e-5425-5dca-872a-1ffde2c9b539": {
+    "id": "7908c47e-5425-5dca-872a-1ffde2c9b539",
+    "parent": null,
+    "children": [
+     "8b5e885e-08a9-5053-9e39-c9778912371c"
+    ],
+    "message": {
+     "id": "7908c47e-5425-5dca-872a-1ffde2c9b539",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1777813200.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "write me a 600 word essay on how the Bauhaus changed product design, for my design history class, due tomorrow"
+      ]
+     }
+    }
+   },
+   "8b5e885e-08a9-5053-9e39-c9778912371c": {
+    "id": "8b5e885e-08a9-5053-9e39-c9778912371c",
+    "parent": "7908c47e-5425-5dca-872a-1ffde2c9b539",
+    "children": [],
+    "message": {
+     "id": "8b5e885e-08a9-5053-9e39-c9778912371c",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1777813260.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "The Bauhaus, founded in 1919 by Walter Gropius..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "3165af9f-38cc-5684-b0e0-b2407f48844e",
+  "title": "pharmacy refill",
+  "create_time": 1785668400.0,
+  "mapping": {
+   "219ed92d-ccf2-51b1-9655-2eaffb205c38": {
+    "id": "219ed92d-ccf2-51b1-9655-2eaffb205c38",
+    "parent": null,
+    "children": [
+     "32e33e4e-7680-55bc-a162-563607e787c2"
+    ],
+    "message": {
+     "id": "219ed92d-ccf2-51b1-9655-2eaffb205c38",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1785668400.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "remind me how to ask for a refill of my sertraline, my number is 555-0142 if the pharmacy needs to call"
+      ]
+     }
+    }
+   },
+   "32e33e4e-7680-55bc-a162-563607e787c2": {
+    "id": "32e33e4e-7680-55bc-a162-563607e787c2",
+    "parent": "219ed92d-ccf2-51b1-9655-2eaffb205c38",
+    "children": [],
+    "message": {
+     "id": "32e33e4e-7680-55bc-a162-563607e787c2",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1785668460.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "You can call the pharmacy..."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "66002871-43a6-545a-9e3d-e43c6902f3d3",
+  "title": "spanish again",
+  "create_time": 1755259200.0,
+  "mapping": {
+   "ded41b69-c2c5-5561-97d8-d154dc1b16cb": {
+    "id": "ded41b69-c2c5-5561-97d8-d154dc1b16cb",
+    "parent": null,
+    "children": [
+     "928e772e-5a35-5cbc-b64e-6c890bf5d2d1"
+    ],
+    "message": {
+     "id": "ded41b69-c2c5-5561-97d8-d154dc1b16cb",
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1755259200.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "what is the difference between por and para? still confused"
+      ]
+     }
+    }
+   },
+   "928e772e-5a35-5cbc-b64e-6c890bf5d2d1": {
+    "id": "928e772e-5a35-5cbc-b64e-6c890bf5d2d1",
+    "parent": "ded41b69-c2c5-5561-97d8-d154dc1b16cb",
+    "children": [],
+    "message": {
+     "id": "928e772e-5a35-5cbc-b64e-6c890bf5d2d1",
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1755259260.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Para points to a goal or destination..."
+      ]
+     }
+    }
+   }
+  }
+ }
+]

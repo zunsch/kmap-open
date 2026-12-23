@@ -1,0 +1,29 @@
+[
+ {
+  "name": {
+   "en": "Finishes small hands-on jobs",
+   "zh": "小件动手活能做完"
+  },
+  "scope": {
+   "en": "short projects, 2025 to 2026",
+   "zh": "2025 到 2026 年的小项目"
+  },
+  "for": [
+   "dc0ac8c923",
+   "70c147aa80",
+   "4f129cdc98",
+   "7eebd6c777"
+  ],
+  "against": [
+   "2955a00f93"
+  ],
+  "unknown": [
+   "10f2c16581",
+   "7b2d3015aa"
+  ],
+  "test": {
+   "en": "three small projects in a row left unfinished",
+   "zh": "连续三个小项目没做完"
+  }
+ }
+]
