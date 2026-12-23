@@ -122,3 +122,17 @@ def test_after_an_update_the_old_copy_makes_way(tmp_path, monkeypatch):
         if app.running(port) == 2: break
         real(.05)
     assert app.running(port) == 2 and not a.is_alive()
+
+
+def test_two_maps_can_be_open_at_once(tmp_path):
+    fs = []
+    for n in 'ab': (tmp_path / n).mkdir(); f = folder(tmp_path / n, [rec(n, '2026-01-01')]); L.apply(f); fs.append(f)
+    def wait(p):
+        for _ in range(100):
+            if app.running(p): return True
+            time.sleep(.1)
+    threading.Thread(target=app.serve, args=(fs[0], 47430, False), daemon=True).start(); assert wait(47430)
+    assert app.serve(fs[0], 47430, False) is None                                  # the same map: the open one is used
+    threading.Thread(target=app.serve, args=(fs[1], 47430, False), daemon=True).start(); assert wait(47431)      # another map: its own window
+    assert app.hello(47430)['data'] == app.mark(fs[0]) and app.hello(47431)['data'] == app.mark(fs[1]) and str(tmp_path) not in json.dumps(app.hello(47431))
+    assert app.serve(fs[1], 47430, False) is None and app.running(47432) == 0

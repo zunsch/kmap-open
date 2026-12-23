@@ -4,7 +4,7 @@ It opens the map in its own window, saves what you write there into the data fol
 out again each time. It needs only Python: no account, no AI, no internet. Nothing leaves the computer; the window talks
 to this program over 127.0.0.1, and a request must carry the key made for this run.
 """
-import datetime as dt, http.server, json, os, re, secrets, shutil, socket, subprocess, sys, tempfile, threading, time, urllib.parse, urllib.request, webbrowser
+import datetime as dt, hashlib, http.server, json, os, re, secrets, shutil, socket, subprocess, sys, tempfile, threading, time, urllib.parse, urllib.request, webbrowser
 from . import guide, levels, validate, views, works
 from .shell_export import build_from_folder
 
@@ -234,7 +234,7 @@ def handler(book, key, port, life):
         def do_GET(self):
             path = self.path.split('?')[0]
             if self.headers.get('Host') not in hosts: return self.out(403, {'error': 'host'})
-            if path == '/hello': return self.out(200, {'kmap': 1, 'build': life.get('build')})
+            if path == '/hello': return self.out(200, {'kmap': 1, 'build': life.get('build'), 'data': life.get('data')})
             if path in ('/', '/index.html', '/index.en.html', '/index.zh.html'):
                 n = path.strip('/') or 'index.html'
                 try: book.fresh(); err = None
@@ -294,20 +294,32 @@ def build():
     return max(int(os.path.getmtime(p)) for p in (os.path.join(HERE, 'app.py'), os.path.join(HERE, 'levels.py'), os.path.join(HERE, 'shell', 'app.js'), os.path.join(HERE, 'shell', 'path.js'), os.path.join(HERE, 'shell', 'works.js'), os.path.join(HERE, 'shell', 'workedit.js')))
 
 
-def running(port):
+def hello(port):
     try:
-        with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(f'http://127.0.0.1:{port}/hello', timeout=1) as r: return json.load(r).get('build') or -1
-    except Exception: return 0
+        with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(f'http://127.0.0.1:{port}/hello', timeout=1) as r: return json.load(r)
+    except Exception: return None
+
+
+def running(port):
+    h = hello(port); return 0 if h is None else h.get('build') or -1
+
+
+def mark(folder):
+    """Tells two data folders apart without saying where they are."""
+    return hashlib.sha256(os.path.normcase(os.path.realpath(folder)).encode('utf-8')).hexdigest()[:16]
 
 
 def serve(folder, port=PORT, window=True):
     """Start, open the window, and stop about three minutes after the last window is closed."""
-    now_, tries = build(), 0
+    now_, tries, me = build(), 0, mark(folder)
+    for port in range(port, port + 10):        # another map may be open: this one then gets the next port
+        h = hello(port)
+        if h is None or h.get('data') in (None, me): break
     while running(port) not in (0, now_) and tries < 40: time.sleep(.3); tries += 1       # an older copy stops by itself after an update
     if running(port):
         if window: open_window(f'http://127.0.0.1:{port}/')
         return None
-    book, key, life = Book(folder), secrets.token_urlsafe(24), dict(seen=0, open=False, build=now_)
+    book, key, life = Book(folder), secrets.token_urlsafe(24), dict(seen=0, open=False, build=now_, data=me)
     http.server.ThreadingHTTPServer.allow_reuse_address = os.name != 'nt'       # on Windows it would let two programs share the port
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', port), handler(book, key, port, life)); srv.daemon_threads = True
 
