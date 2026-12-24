@@ -253,7 +253,7 @@ The career chain: `series` (monthly move counts), `K` (move names), `backtest`, 
 
 | key | what it is |
 |---|---|
-| `school` | records `{src, sub, course, d, v (percent), raw, letter, gr (column level), lv (course level), sys}` |
+| `school` | records `{src, sub, course, d, v (percent), raw, letter, gr (column level), lv (course level), sys}`; optional `final` (the final grade of a course: in the overview, a month and a year that have final grades show those and not the assignments) and `gp` (its grade points when the letter scale is too coarse, such as 3.7 for A-) |
 | `ability` | `{curves: [{src, sub, d, v, n, se}], rows: [{k, v, n}]}` VALUE-scale ability curves. `se` is the standard error: a change smaller than the error is shown as no change. All curves must come from the same raters, or they cannot be compared. `rows` are the five parts of an argument (`issue`, `evidence`, `context`, `position`, `conclusion`); the lowest names the next exercise |
 | `art` | `{pts, ex, curve, off}` work scores |
 | `t0`, `t1` | time range, `YYYY-MM` |

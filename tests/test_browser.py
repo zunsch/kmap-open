@@ -93,3 +93,13 @@ def test_rows_and_spread():
     p = lambda i, own='own': dict(work=str(i), date='2026-01-0%d' % i, rows='critical', own=own, scores=[[3, 1, 2, 2, 2], [3, 2, 2, 2, 2]], skills=['x'])
     assert E.rows([p(1), p(2)]) == [] and E.rows([p(1), p(2), p(3, 'ai')]) == []
     r = E.rows([p(1), p(2), p(3)]); assert [x['v'] for x in r] == [3, 1.5, 2, 2, 2] and r[1]['k'] == 'evidence' and r[1]['n'] == 3
+
+
+def test_final_course_grades_decide_the_month_and_the_year(tmp_path, browser):
+    """2026-12-24: a term average mixed assignments with final grades, so it did not match the school's own GPA."""
+    f = make(tmp_path, MANY); us = site(tmp_path, f); p = os.path.join(f, 'zh', 'grades.json'); G = json.load(open(p))
+    row = lambda d, v, le, **k: dict(src='S', sub='Art', course='C', d=d, v=v, raw=str(v), letter=le, prof=False, gr='Y1', lv='Y1', sys='x', **k)
+    G['school'] = [row('2026-10-10', 95, 'A'), row('2026-12-01', 60, 'C'), row('2026-12-20', 95, 'A', final=True, gp=4), row('2026-12-20', 88, 'A', final=True, gp=3.6)]; G['t0'], G['t1'] = '2026-09', '2026-12'
+    json.dump(G, open(p, 'w')); pg = browser('file://' + [x for x in shell_export.build_from_folder(PK, f, str(tmp_path / 's2')) if x.endswith('index.html')][0])
+    pg.click('.tabs button[data-v=vg]'); pg.wait_for_timeout(1500); t = pg.text_content('#gChart')      # finals (4 + 3.6) / 2; the C assignment stays out
+    assert '3.80' in t and 'Y1 3.8' in t and pg.errs == []

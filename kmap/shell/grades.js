@@ -98,7 +98,8 @@ function drawOverview(t){svg.selectAll('*').remove();const tt=t;const g=svg.appe
  const LVL=GOPT.lvl||{};
  const sch=GS.filter(r=>!(GOPT.noOverview||[]).includes(r.src)&&DD(r.d)<=tt);
  const cols=[...new Set(sch.map(r=>r.gr+'|'+r.d.slice(0,7)))].sort((a,b)=>a.split('|')[1]<b.split('|')[1]?-1:1);
- const S=cols.map(c=>{const [gr,m]=c.split('|');const cs=sch.filter(x=>x.gr===gr&&x.d.slice(0,7)===m);return{gr,d:DD(m+'-15'),v:d3.mean(cs,x=>GPA[letterOf(x)]),n:cs.length}});
+ const S=cols.map(c=>{const [gr,m]=c.split('|');const all=sch.filter(x=>x.gr===gr&&x.d.slice(0,7)===m),fin=all.filter(x=>x.final),cs=fin.length?fin:all;return{gr,d:DD(m+'-15'),v:d3.mean(cs,x=>x.gp??GPA[letterOf(x)]),n:cs.length,fin:fin.length}});   // a month with final course grades shows those, not the assignments that went into them
+ const yearAvg=k=>{const q=S.filter(q=>q.gr===k),f=q.filter(q=>q.fin);return d3.mean(f.length?f:q,q=>q.v)};
  const a0=d3.min(KEYS.filter(k=>SER[k].kind==='abil'&&SER[k].pts.length),k=>+SER[k].pts[0].d),ak=KEYS.filter(k=>SER[k].kind==='abil'&&SER[k].pts.length&&SER[k].pts[0].d-a0<92*864e5);const A=[];   // the same subjects from start to end, so the line cannot move because a new subject joined
  for(let d=new Date(T0);d<=tt;d=new Date(d.getFullYear(),d.getMonth()+1,15)){const vs=ak.map(k=>valAt(SER[k],d)).filter(v=>v!=null);if(vs.length)A.push({d,v:d3.mean(vs),n:vs.length})}
  const PW=NAR?W-20:(W-60)/2,PH=300,px=[10,NAR?10:PW+50],py=[60,NAR?60+PH+70:60];
@@ -118,7 +119,7 @@ function drawOverview(t){svg.selectAll('*').remove();const tt=t;const g=svg.appe
   g.append('text').attr('x',X+16).attr('y',Y+PH-8).style('fill','#e9edf7').style('font-size','12.5px').text(endTxt);
   return {x,y}}
  if(S.length)panel(0,'学校成绩：平均等级',TX('ov_school_sub',{scale:GSC.filter(s=>s[2]>0).map(s=>s[0]+'='+s[2]).join('，')}),[Math.max(0,GPAX[0]+.8),GPAX[1]+.2],GPAT,S,'#3fbf7f',
-   [...new Set(S.map(q=>q.gr))].map(k=>`${(LVL[k]||k||'')} ${d3.mean(S.filter(q=>q.gr===k),q=>q.v).toFixed(1)}`).join('  →  '),
+   [...new Set(S.map(q=>q.gr))].map(k=>`${(LVL[k]||k||'')} ${yearAvg(k).toFixed(1)}`).join('  →  '),
    (g,x,y,X,Y)=>{let prev=null;S.forEach((d,i)=>{if(d.gr!==prev){g.append('line').attr('x1',x(d.d)-4).attr('x2',x(d.d)-4).attr('y1',y(4.2)).attr('y2',Y+PH-48).attr('stroke','rgba(255,255,255,.12)');g.append('text').attr('x',x(d.d)-1).attr('y',Y+PH-36).style('fill','#ffe08a').style('font-size','10.5px').text(LVL[d.gr]||d.gr);prev=d.gr}})});
  if(A.length)panel(1,TX('ov_ab',{k:ak.slice(0,3).join(', ')+(ak.length>3?' …':'')}),'AAC&U VALUE 量表 1 到 4。2 = 能做但有缺口，3 = 基本完整、有依据',[1,3.5],[[1,'1 基准'],[2,'2'],[3,'3'],[3.5,'']].filter(x=>x[1]!==''),A,'#ffe08a',
    `${fmt(aFirst.d).slice(0,4)} 年 ${aFirst.v.toFixed(2)} → 现在 ${aLast.v.toFixed(2)}；浅色带是大学参考（2 到 2.35）`,
